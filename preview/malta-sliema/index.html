@@ -241,4 +241,6 @@ function carCalc(){document.getElementById("cbox").style.display=con.checked?"bl
 document.getElementById("send").onclick=()=>{const car=carCalc();const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value+(car?"\nCar: "+car:"")+"\n\n#site-malta-sliema";
 if(WA){const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return} // (page has its own open(), so no window.open)
 const el=document.getElementById("toast");el.textContent="Preview: on your live site this sends to your WhatsApp → “"+msg.replace(/\n/g," · ")+"”";el.classList.add("on");setTimeout(()=>el.classList.remove("on"),6000)};
+// deep link from the WhatsApp assistant: …/?ci=YYYY-MM-DD&co=YYYY-MM-DD#apt-<listingId> opens that apartment with the dates
+(()=>{const h=location.hash.match(/^#apt-(\d+)/);if(!h)return;const i=L.findIndex(x=>String(x.id)===h[1]);if(i<0)return;const q=new URLSearchParams(location.search),d=/^\d{4}-\d{2}-\d{2}$/;if(d.test(q.get("ci")||""))ci.value=q.get("ci");if(d.test(q.get("co")||""))co.value=q.get("co");open(i,false)})();
 </script></body></html>
