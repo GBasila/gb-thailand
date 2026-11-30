@@ -212,6 +212,17 @@
   .lang a { text-decoration:none; padding:6px 7px; border-radius:6px; opacity:.75; color:inherit } .lang a.cur { opacity:1; background:rgba(255,255,255,.18) } .lang a:hover { opacity:1 }
   @media (max-width:440px){ .logo { font-size:12px; letter-spacing:.08em } header .btn { padding:9px 12px; font-size:13px } .lang { gap:0 } .lang a { padding:5px 4px } }
   @media (max-width:820px){ .lang { margin:0 8px 0 auto } .lang a { padding:6px 5px } }
+  /* ── "any local business" grid (links to /for/<slug>/) ── */
+  .biz { margin-top:72px }
+  .biz-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr)); gap:14px; margin-top:30px }
+  .biz-card { display:flex; flex-direction:column; text-decoration:none; padding:22px; transition:border-color .2s, box-shadow .2s }
+  .biz-card:hover { border-color:var(--green); box-shadow:0 12px 30px rgba(16,40,34,.08) }
+  .biz-card .ico { font-size:30px; line-height:1; margin-bottom:10px }
+  .biz-card h3 { font-size:20px }
+  .biz-card .scn { margin-top:12px; font-size:14px; font-style:italic; color:var(--ink); background:#f3efe6; border-radius:12px; padding:10px 12px }
+  .biz-card .scn b { display:block; font-style:normal; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--green); margin-bottom:2px }
+  .biz-card .tag { margin-top:auto; padding-top:14px }
+  .biz-price { margin-top:22px; font-weight:600; color:var(--green) }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"GB Management Thailand","legalName":"GB MANAGEMENT (THAILAND) CO., LTD.","taxID":"0835569003781","url":"https://gbmanagementthailand.com/","telephone":"+66632287050","address":{"@type":"PostalAddress","streetAddress":"63/70 Moo 5, Bo Phut","addressLocality":"Koh Samui","addressRegion":"Surat Thani","addressCountry":"TH"}}</script>
 </head>
@@ -317,7 +328,24 @@
   <div class="who">
     <div class="card"><h3>ปล่อยเช่าวิลล่า</h3><p>มีประกาศบน Airbnb, Booking หรือ Agoda อยู่แล้ว? ใช้ต่อไปได้เลย แล้วเพิ่มช่องทางจองตรงของคุณเองควบคู่กัน — แขกที่จองกับคุณโดยตรงไม่ต้องเสียค่าคอมมิชชั่นเว็บจอง</p><span class="tag">ทัก WhatsApp พิมพ์ RENT</span></div>
     <div class="card"><h3>ขายวิลล่า</h3><p>ผู้ซื้อของคุณอาจอยู่ต่างประเทศ เรานำเสนอวิลล่าของคุณผ่านรีลส์และบน GB Villas Thailand และผู้สนใจที่จริงจังจะติดต่อคุณโดยตรง</p><span class="tag">ทัก WhatsApp พิมพ์ SELL</span></div>
-    <div class="card"><h3>ทำธุรกิจในท้องถิ่น</h3><p>คาเฟ่ สปา ทัวร์ ธุรกิจให้เช่า: รีลส์ เว็บไซต์ และการจองผ่าน WhatsApp เพื่อให้ลูกค้าติดต่อคุณได้โดยไม่ผ่านคนกลาง</p><span class="tag">ทัก WhatsApp พิมพ์ DIRECT</span></div>
+  </div>
+  <div class="biz" id="business">
+    <div class="eyebrow">ธุรกิจท้องถิ่นทุกประเภท</div>
+    <h2>ไม่ใช่แค่วิลล่า — ธุรกิจท้องถิ่นทุกประเภท</h2>
+    <p class="lead">รีลส์ เว็บไซต์ของคุณเอง และผู้ช่วย WhatsApp ที่ตอบลูกค้าตลอด 24 ชั่วโมงในภาษาของลูกค้า — ปรับให้เข้ากับธุรกิจของคุณ</p>
+    <div class="biz-grid">
+      <a class="card biz-card" href="/th/for/restaurants/"><span class="ico" aria-hidden="true">🍜</span><h3>ร้านอาหารและคาเฟ่</h3><p>รีลส์เมนูและบรรยากาศร้าน เว็บไซต์พร้อมเมนูและรูปภาพ และผู้ช่วยตอบ WhatsApp เรื่องเวลาเปิด-ปิด เมนู การเดินทาง และการจองโต๊ะ</p><p class="scn"><b>ตัวอย่าง:</b>นักท่องเที่ยวทักมาตอนห้าทุ่มเป็นภาษาเยอรมัน — ผู้ช่วยตอบให้ แล้วส่งคำขอจองโต๊ะ 4 ที่มาให้คุณ</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/spa/"><span class="ico" aria-hidden="true">💆</span><h3>สปาและร้านนวด</h3><p>ราคาบริการบนเว็บไซต์ รีลส์ทรีตเมนต์ และรับจองผ่าน WhatsApp — คุณยืนยันด้วยการแตะครั้งเดียว</p><p class="scn"><b>ตัวอย่าง:</b>ลูกค้าเลือกนวดและเวลาที่ต้องการ — คุณได้รับคำขอจองที่พร้อมแล้ว</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/tours/"><span class="ico" aria-hidden="true">🚤</span><h3>ทัวร์และทริปเรือ</h3><p>แคตตาล็อกทัวร์พร้อมราคา รีลส์จากเส้นทางทัวร์ ตอบคำถาม และรับคำขอจองตามวันที่</p><p class="scn"><b>ตัวอย่าง:</b>ต้องเตรียมอะไรไป? มีรถรับส่งไหม? ผู้ช่วยตอบให้เอง</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/rentals/"><span class="ico" aria-hidden="true">🛵</span><h3>ให้เช่ามอเตอร์ไซค์ รถยนต์ และเรือ</h3><p>แคตตาล็อกพร้อมราคารายวันและรายสัปดาห์ รีลส์รถและเรือของคุณ และรับคำขอเช่าผ่าน WhatsApp</p><p class="scn"><b>ตัวอย่าง:</b>ลูกค้าส่งวันที่มา — คุณยืนยัน</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/hotels/"><span class="ico" aria-hidden="true">🏨</span><h3>โรงแรม เกสต์เฮาส์ และโฮสเทล</h3><p>เหมือนกับวิลล่า: รับจองตรงโดยไม่เสียค่าคอมมิชชั่น และซิงก์ปฏิทินกับ Booking และ Airbnb</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/real-estate/"><span class="ico" aria-hidden="true">🏡</span><h3>นายหน้าอสังหาริมทรัพย์</h3><p>รีลส์ทรัพย์ของคุณ แคตตาล็อกอสังหาฯ และผู้ช่วยที่เก็บความต้องการของผู้ซื้อ: งบประมาณ ทำเล จำนวนห้องนอน</p><p class="scn"><b>ตัวอย่าง:</b>คุณได้ผู้ซื้อที่พร้อมคุย ไม่ใช่แค่ “ราคาเท่าไร?”</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/fitness/"><span class="ico" aria-hidden="true">🥊</span><h3>มวยไทย ฟิตเนส และโยคะ</h3><p>ตารางคลาสบนเว็บไซต์ รีลส์การฝึก และรับจองคลาสทดลอง</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/diving/"><span class="ico" aria-hidden="true">🤿</span><h3>โรงเรียนสอนดำน้ำ</h3><p>คอร์สและราคา รีลส์ใต้น้ำ และรับจองคอร์ส</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/beauty/"><span class="ico" aria-hidden="true">💇</span><h3>ร้านเสริมสวยและบาร์เบอร์</h3><p>รีลส์ผลงานของคุณ ราคาบริการบนเว็บไซต์ และรับจองคิวผ่าน WhatsApp</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+      <a class="card biz-card" href="/th/for/photographers/"><span class="ico" aria-hidden="true">📸</span><h3>ช่างภาพ งานแต่งงาน และคลาสสอนทำอาหาร</h3><p>เว็บไซต์พอร์ตโฟลิโอ รีลส์ผลงาน และรับคำขอจองตามวันที่</p><span class="tag">ดูวิธีการทำงาน →</span></a>
+    </div>
+    <p class="biz-price">แพ็กเกจเดียวสำหรับทุกธุรกิจ — GB Autopilot: ฟรี 7 วัน จากนั้น ฿990/เดือน · ยกเลิกได้ทุกเมื่อ</p>
   </div>
 </div></section>
 
