@@ -1,0 +1,10 @@
+restaurants	https://www.pexels.com/photo/beachside-dining-with-delicious-thai-cuisine-31029401/	Ali Kazal
+tours	https://www.pexels.com/photo/a-boat-moored-on-a-shore-9625358/	jaspreet kaur
+rentals	https://www.pexels.com/photo/a-motor-scooter-parked-on-a-street-on-the-background-of-palm-trees-20637879/	Ridwan Nugraha
+hotels	https://www.pexels.com/photo/swimming-pool-beside-cottages-2259226/	Darrell Fraser
+real-estate	https://www.pexels.com/photo/palm-tree-over-pool-19570521/	Lukas  Faust
+fitness	https://www.pexels.com/photo/intense-muay-thai-sparring-match-indoors-40608839/	Hera Permata S
+diving	https://www.pexels.com/photo/divers-swimming-over-the-corals-4610201/	Tom Fisk
+beauty	https://www.pexels.com/photo/a-barber-cutting-a-client-s-beard-7518732/	Pavel Danilyuk
+photographers	https://www.pexels.com/photo/man-and-woman-walking-of-body-of-water-1024993/	Asad Photo Maldives
+spa	https://www.pexels.com/photo/black-stones-on-woman-s-back-5378218/	Engin Akyurt

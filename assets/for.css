@@ -110,3 +110,7 @@ footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:
 :lang(th) .eyebrow, :lang(th) .lang, :lang(th) .badge, :lang(th) .req .h, :lang(th) .blocks .card .lbl { font-family:"JetBrains Mono", "Noto Sans Thai", monospace; letter-spacing:.02em }
 :lang(th) .phero h1 { line-height:1.3 } :lang(th) h2 { line-height:1.35 } :lang(th) .card h3 { line-height:1.35 }
 :lang(th) .lead, :lang(th) .card p, :lang(th) .timeline p { line-height:1.7 }
+
+/* photo hero for business pages (real photo instead of emoji) */
+.phero.has-photo { background:linear-gradient(90deg, rgba(8,32,27,.9) 0%, rgba(8,32,27,.62) 50%, rgba(8,32,27,.22) 100%), var(--img) center/cover no-repeat }
+@media (max-width:760px){ .phero.has-photo { background:linear-gradient(180deg, rgba(8,32,27,.72) 0%, rgba(8,32,27,.88) 100%), var(--img) center/cover no-repeat } }
