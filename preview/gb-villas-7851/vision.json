@@ -1,0 +1,27 @@
+{
+ "img/home/03.jpg": {
+  "desc": "Modern kitchen with wood cabinets and black countertops",
+  "kind": "interior",
+  "wow": 4
+ },
+ "img/home/01.jpg": {
+  "desc": "Dark living room with panoramic sliding doors ocean view",
+  "kind": "interior",
+  "wow": 6
+ },
+ "img/home/00.jpg": {
+  "desc": "Modern living room with panoramic ocean and pool view",
+  "kind": "interior",
+  "wow": 7
+ },
+ "img/home/04.jpg": {
+  "desc": "Modern open-plan living area with teal accent walls and staircase",
+  "kind": "interior",
+  "wow": 5
+ },
+ "img/home/02.jpg": {
+  "desc": "Open plan dining kitchen living room teal accent walls",
+  "kind": "interior",
+  "wow": 5
+ }
+}
