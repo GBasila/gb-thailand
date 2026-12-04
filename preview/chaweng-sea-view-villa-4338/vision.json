@@ -1,0 +1,32 @@
+{
+ "img/1832567410219555171/04.jpg": {
+  "desc": "Modern kitchen with light wood cabinets and black countertops",
+  "kind": "interior",
+  "wow": 5,
+  "screenshot": false
+ },
+ "img/1832567410219555171/03.jpg": {
+  "desc": "Open-plan dining kitchen living room with teal walls ocean view",
+  "kind": "interior",
+  "wow": 7,
+  "screenshot": false
+ },
+ "img/1832567410219555171/02.jpg": {
+  "desc": "Bedroom with floor-to-ceiling glass doors opening to turquoise ocean view",
+  "kind": "bedroom",
+  "wow": 9,
+  "screenshot": false
+ },
+ "img/1832567410219555171/01.jpg": {
+  "desc": "Modern living room with panoramic sliding doors ocean view pool",
+  "kind": "interior",
+  "wow": 8,
+  "screenshot": false
+ },
+ "img/1832567410219555171/00.jpg": {
+  "desc": "Infinity pool overlooking turquoise ocean through lush tropical trees",
+  "kind": "pool",
+  "wow": 9,
+  "screenshot": false
+ }
+}
