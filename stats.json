@@ -1,19 +1,26 @@
 {
-  "updatedAt": "2026-12-05T17:05:39.985Z",
+  "updatedAt": "2026-12-05T17:07:36.776Z",
   "countingSince": "2026-12-06",
   "totals": {
     "siteViews": 1,
-    "siteVisits": 0,
-    "socialViews": 3867,
+    "siteVisits": 1,
+    "socialViews": 3868,
     "likes": 63,
     "posts": 24,
-    "followers": 504,
+    "followers": 505,
     "waContacts": 4,
     "requests": 6,
     "confirmed": 4,
     "paid": 2,
     "sites": 9
   },
-  "countries": [],
-  "sources": {}
+  "countries": [
+    [
+      "TH",
+      1
+    ]
+  ],
+  "sources": {
+    "direct": 1
+  }
 }
