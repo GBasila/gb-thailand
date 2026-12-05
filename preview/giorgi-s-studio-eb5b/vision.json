@@ -1,0 +1,32 @@
+{
+ "img/home/00.jpg": {
+  "desc": "Beauty salon sidewalk sign on urban street",
+  "kind": "other",
+  "wow": 2,
+  "screenshot": false
+ },
+ "img/home/04.jpg": {
+  "desc": "Two hands with long stiletto nails gold spider charms",
+  "kind": "other",
+  "wow": 3,
+  "screenshot": false
+ },
+ "img/home/03.jpg": {
+  "desc": "Two hands with French tip acrylic nails holding phone",
+  "kind": "other",
+  "wow": 2,
+  "screenshot": false
+ },
+ "img/home/02.jpg": {
+  "desc": "Hands with long stiletto nails gold floral jewel embellishments",
+  "kind": "other",
+  "wow": 2,
+  "screenshot": false
+ },
+ "img/home/01.jpg": {
+  "desc": "Nail salon with shelves of colorful nail polish bottles",
+  "kind": "other",
+  "wow": 3,
+  "screenshot": false
+ }
+}
