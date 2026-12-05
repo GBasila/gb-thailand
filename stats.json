@@ -1,19 +1,35 @@
 {
-  "updatedAt": "2026-12-05T17:09:47.607Z",
+  "updatedAt": "2026-12-05T17:26:44.575Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 0,
-    "siteVisits": 0,
-    "socialViews": 3868,
+    "siteViews": 4,
+    "siteVisits": 3,
+    "socialViews": 3873,
     "likes": 63,
     "posts": 24,
-    "followers": 505,
+    "followers": 512,
     "waContacts": 3,
     "requests": 4,
     "confirmed": 3,
     "paid": 2,
-    "sites": 8
+    "sites": 9,
+    "leads": 15
   },
-  "countries": [],
-  "sources": {}
+  "leadsBySource": {
+    "WhatsApp напрямую": 6,
+    "Instagram": 4,
+    "сайты": 2,
+    "Facebook": 1,
+    "LINE": 1,
+    "приглашение": 1
+  },
+  "countries": [
+    [
+      "TH",
+      3
+    ]
+  ],
+  "sources": {
+    "direct": 3
+  }
 }
