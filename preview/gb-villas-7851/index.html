@@ -111,7 +111,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 <p id="av" class="av"></p><button class="btn" id="send">Send request on WhatsApp</button><p class="note">Opens a WhatsApp chat with the host, with the stay and dates filled in.</p></div></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
-const WA="66966897851";
+const WA="66632287050";
 const L=[{"id":"home","pn":0,"ps":"","t":"GB Villas","type":"","r":"","s":[],"p":["img/home/00.jpg","img/home/01.jpg","img/home/02.jpg","img/home/03.jpg","img/home/04.jpg","img/home/05.jpg","img/home/06.jpg","img/home/07.jpg"]}];
 const fr=[...document.querySelectorAll(".hero .fr")],tags=["Modern living room with panoramic ocean and pool view"];let k=0;
 if(fr.length>1&&!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{fr[k].classList.remove("on");k=(k+1)%fr.length;fr[k].classList.add("on");document.getElementById("tag").textContent=tags[k]},5500);
@@ -135,7 +135,7 @@ function chk(){if(!av)return;av.className="av";av.textContent="";if(!AV||!cur||!
  const n=Math.round((new Date(co.value)-new Date(ci.value))/864e5),est=cur.pn?" · ≈ "+cur.ps+(cur.pn*n)+" for "+n+" night"+(n>1?"s":"")+" (the host confirms the final price)":"";
  if(hit){av.classList.add("busy");av.textContent="❌ Booked "+hit.start+" → "+hit.end+" — try other dates"}else{av.classList.add("free");av.textContent="✅ Available for your dates"+est}}
 ci.onchange=co.onchange=chk;
-document.getElementById("send").onclick=()=>{const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value;
+document.getElementById("send").onclick=()=>{const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value+"\n\n#site-gb-villas-7851";
 if(WA){const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return} // (page has its own open(), so no window.open)
 const el=document.getElementById("toast");el.textContent="Preview: on your live site this sends to your WhatsApp → “"+msg.replace(/\n/g," · ")+"”";el.classList.add("on");setTimeout(()=>el.classList.remove("on"),6000)};
 // deep link from the WhatsApp assistant: …/?ci=YYYY-MM-DD&co=YYYY-MM-DD#apt-<listingId> opens that apartment with the dates
