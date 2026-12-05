@@ -114,3 +114,6 @@ footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:
 /* photo hero for business pages (real photo instead of emoji) */
 .phero.has-photo { background:linear-gradient(90deg, rgba(8,32,27,.9) 0%, rgba(8,32,27,.62) 50%, rgba(8,32,27,.22) 100%), var(--img) center/cover no-repeat }
 @media (max-width:760px){ .phero.has-photo { background:linear-gradient(180deg, rgba(8,32,27,.72) 0%, rgba(8,32,27,.88) 100%), var(--img) center/cover no-repeat } }
+.float-line { bottom:88px; background:#06C755 }
+.btn-line { background:#06C755; color:#fff }
+.btn-line:hover { background:#05a548 }
