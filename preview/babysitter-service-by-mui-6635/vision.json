@@ -1,0 +1,58 @@
+{
+ "img/home/01.jpg": {
+  "desc": "Woman taking mirror selfie with young girl in pink",
+  "kind": "other",
+  "wow": 1,
+  "screenshot": false,
+  "child_face": true
+ },
+ "img/home/05.jpg": {
+  "desc": "Babysitting services promotional flyer with photos and text",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": true
+ },
+ "img/home/03.jpg": {
+  "desc": "Babysitter nanny service promotional collage with reviews and photos",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": true
+ },
+ "img/home/02.jpg": {
+  "desc": "Collage of WhatsApp chat screenshots and family photos with nanny",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": true
+ },
+ "img/home/04.jpg": {
+  "desc": "First Aid CPR training certificate from Thai International Hospital",
+  "kind": "other",
+  "wow": 1,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/00.jpg": {
+  "desc": "Certificate document from Bangkok Nanny Center with signature",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/07.jpg": {
+  "desc": "Babysitter service promotional collage with reviews and photo",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": true
+ },
+ "img/home/06.jpg": {
+  "desc": "Collage of babysitter service reviews and social media posts",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": true
+ }
+}
