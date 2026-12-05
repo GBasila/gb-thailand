@@ -72,7 +72,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.hero .fr{transition:opacity .3s}.js .rv{opacity:1;transform:none}}
 .av{font-size:13px;margin:8px 0 2px;color:var(--muted)}.av.free{color:#1d7a46;font-weight:600}.av.busy{color:#b4332a;font-weight:600}
-</style></head><body>
+</style><script>(function(){try{var k="gbsrc",u=new URLSearchParams(location.search),s=u.get("src")||u.get("utm_source");if(!s&&!localStorage.getItem(k)){var r=document.referrer;if(r&&r.indexOf(location.hostname)<0){var h=new URL(r).hostname;s=/instagram/.test(h)?"ig":/facebook|fb\./.test(h)?"fb":/google\./.test(h)?"google":/line\.me|naver/.test(h)?"line":/tiktok/.test(h)?"tiktok":/bing|yahoo|duckduck/.test(h)?"search":h.replace(/^www\./,"")}}if(s)localStorage.setItem(k,String(s).toLowerCase().replace(/[^a-z0-9.-]/g,"").slice(0,30));window.GBSRC=" #from-"+(localStorage.getItem(k)||"direct")}catch(e){window.GBSRC=""}})();</script></head><body>
 <div class="demo">PRIVATE PREVIEW for the owner · not public · by GB Management · photos &amp; details from your Airbnb listings · name, colours and texts can be changed</div>
 <header id="hd"><div class="wrap"><div class="logo">Sunset House Bophut<small>Bo Phut, Thailand</small></div><nav><a href="#stays">Stays</a><a href="#why">Book direct</a><a href="#faq">FAQ</a><a class="btn" href="#stays">Check dates</a></nav></div></header>
 <section class="hero" style="padding:0">
@@ -134,7 +134,7 @@ function chk(){if(!av)return;av.className="av";av.textContent="";if(!AV||!cur||!
  if(hit){av.classList.add("busy");av.textContent="❌ Booked "+hit.start+" → "+hit.end+" — try other dates"}else{av.classList.add("free");av.textContent="✅ Available for your dates"}}
 ci.onchange=co.onchange=chk;
 document.getElementById("send").onclick=()=>{const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value+"\n\n#site-sunset-house-bophut-5699";
-if(WA){const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return} // (page has its own open(), so no window.open)
+if(WA){const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg+(window.GBSRC||""));a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return} // (page has its own open(), so no window.open)
 const el=document.getElementById("toast");el.textContent="Preview: on your live site this sends to your WhatsApp → “"+msg.replace(/\n/g," · ")+"”";el.classList.add("on");setTimeout(()=>el.classList.remove("on"),6000)};
 // deep link from the WhatsApp assistant: …/?ci=YYYY-MM-DD&co=YYYY-MM-DD#apt-<listingId> opens that apartment with the dates
 (()=>{const h=location.hash.match(/^#apt-(\d+)/);if(!h)return;const i=L.findIndex(x=>String(x.id)===h[1]);if(i<0)return;const q=new URLSearchParams(location.search),d=/^\d{4}-\d{2}-\d{2}$/;if(d.test(q.get("ci")||""))ci.value=q.get("ci");if(d.test(q.get("co")||""))co.value=q.get("co");open(i,false)})();
