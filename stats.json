@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:08:21.787Z",
+  "updatedAt": "2026-12-05T17:09:47.607Z",
   "countingSince": "2026-12-06",
   "totals": {
     "siteViews": 0,
@@ -8,11 +8,11 @@
     "likes": 63,
     "posts": 24,
     "followers": 505,
-    "waContacts": 4,
-    "requests": 6,
-    "confirmed": 4,
+    "waContacts": 3,
+    "requests": 4,
+    "confirmed": 3,
     "paid": 2,
-    "sites": 9
+    "sites": 8
   },
   "countries": [],
   "sources": {}
