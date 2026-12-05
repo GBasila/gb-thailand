@@ -1,0 +1,37 @@
+{
+ "img/home/00.jpg": {
+  "desc": "Stripe payment page on mobile phone screen",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/02.jpg": {
+  "desc": "Spanish crime novel book cover displayed as 3D mockup",
+  "kind": "other",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/01.jpg": {
+  "desc": "Book cover promotional poster with woman holding confidential folder",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/03.jpg": {
+  "desc": "Book cover showing woman holding confidential folder at industrial port",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/04.jpg": {
+  "desc": "Book promotional banner for Spanish noir novel about missing persons",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ }
+}
