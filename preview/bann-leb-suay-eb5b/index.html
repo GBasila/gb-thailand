@@ -35,7 +35,7 @@ section{padding:70px 0}h2{font-size:clamp(32px,4.4vw,50px);line-height:1.05;marg
 .req{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:34px 24px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}@media(max-width:760px){.req{grid-template-columns:1fr}}
 .form label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
 .form input,.form textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px;font:inherit;background:#fff;margin-top:3px}.form textarea{min-height:80px;resize:vertical}
-.form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.form .btn{width:100%;margin-top:16px;text-align:center}.note{font-size:12px;color:var(--muted);margin-top:10px}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.req>*{min-width:0}.form{min-width:0}.chips{display:flex;gap:8px;overflow-x:auto;max-width:100%;padding:4px 0 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:0 0 auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}.chips button.on{background:var(--deep);color:#fff;border-color:var(--deep)}.chips button:disabled{opacity:.35;cursor:default}#times{flex-wrap:wrap}.form .btn{width:100%;margin-top:16px;text-align:center}.note{font-size:12px;color:var(--muted);margin-top:10px}
 footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 .modal{position:fixed;inset:0;z-index:50;background:rgba(15,8,12,.9);display:none;align-items:center;justify-content:center;padding:16px}.modal.open{display:flex}
 .modal img{max-width:100%;max-height:88vh;border-radius:18px}.x{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
@@ -56,8 +56,8 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 <section class="how" id="how"><div class="wrap"><h2 class="rv">How it works</h2><p class="sub rv">Simple and fast, right from your phone.</p>
 <div class="grid"><div class="rv"><span class="n">1</span><b>Look around</b><p>See our photos and pick what you like.</p></div><div class="rv"><span class="n">2</span><b>Send a request</b><p>One tap opens WhatsApp with your request filled in.</p></div><div class="rv"><span class="n">3</span><b>Get an answer</b><p>We reply on WhatsApp and confirm with you.</p></div></div></div></section>
 <section id="book"><div class="wrap"><div class="req rv"><div><h2>Book an appointment</h2><p class="sub" style="margin:0">Fill in what you like. It opens WhatsApp with your request ready to send. We answer quickly.</p></div>
-<div class="form"><div class="two"><div><label>Preferred day</label><input type="date" id="bd"></div><div><label>Preferred time</label><input type="time" id="bt"></div></div>
-<label>What would you like?</label><textarea id="bn" placeholder="e.g. gel manicure, nail art"></textarea>
+<div class="form"><div id="cal" hidden><label>Choose a day</label><div class="chips" id="days"></div><label>Free times</label><div class="chips" id="times"><span class="note">Pick a day first</span></div></div><div id="manual"><div class="two"><div><label>Preferred day</label><input type="date" id="bd"></div><div><label>Preferred time</label><input type="time" id="bt"></div></div>
+</div><label>Your name</label><input id="nm" autocomplete="name" placeholder="Your name"><label>What would you like?</label><textarea id="bn" placeholder="e.g. gel manicure, nail art"></textarea>
 <button class="btn" id="send">Send request on WhatsApp</button><p class="note">Opens WhatsApp with your request filled in.</p></div></div></div></section>
 <footer>Bann Leb Suay · Koh Samui, Thailand · website preview by GB Management</footer>
 <div class="modal" id="m"><button class="x" id="mx" aria-label="Close">×</button><img id="mi" alt=""></div>
@@ -70,6 +70,13 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 const m=document.getElementById("m"),mi=document.getElementById("mi");document.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{mi.src=P[+b.dataset.p];m.classList.add("open")});
 const close=()=>m.classList.remove("open");document.getElementById("mx").onclick=close;m.onclick=e=>{if(e.target===m)close()};addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 const bd=document.getElementById("bd"),bt=document.getElementById("bt"),bn=document.getElementById("bn");if(bd)bd.min=new Date().toISOString().slice(0,10);
-document.getElementById("send").onclick=()=>{const msg=MSG+(bd&&bd.value?"\nDay: "+bd.value:"")+(bt&&bt.value?"\nTime: "+bt.value:"")+(bn.value.trim()?"\n"+bn.value.trim():"")+"\n\n#site-bann-leb-suay-eb5b";
+let pick=null;const nm=document.getElementById("nm");
+// live free times from the booking calendar (owner 2026-12-05); if it can't load, the plain day/time fields stay
+fetch("https://wa.gbmanagementthailand.com"+"/api/slots/bann-leb-suay-eb5b?days=14").then(r=>r.ok?r.json():Promise.reject()).then(j=>{const D=(j.days||[]).filter(d=>d.slots.length);if(!D.length)return;
+const days=document.getElementById("days"),times=document.getElementById("times");document.getElementById("cal").hidden=false;document.getElementById("manual").hidden=true;
+const showDay=(d,btn)=>{days.querySelectorAll("button").forEach(b=>b.classList.remove("on"));btn.classList.add("on");pick=null;times.innerHTML="";
+d.slots.forEach(t=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>{times.querySelectorAll("button").forEach(x=>x.classList.remove("on"));b.classList.add("on");pick={date:d.date,day:d.day,time:t}};times.appendChild(b)})};
+D.forEach((d,i)=>{const b=document.createElement("button");b.type="button";b.textContent=d.day;b.onclick=()=>showDay(d,b);days.appendChild(b);if(!i)showDay(d,b)})}).catch(()=>{});
+document.getElementById("send").onclick=()=>{const msg=MSG+(pick?"\nDay: "+pick.date+" ("+pick.day+")\nTime: "+pick.time:(bd&&bd.value?"\nDay: "+bd.value:"")+(bt&&bt.value?"\nTime: "+bt.value:""))+(nm&&nm.value.trim()?"\nName: "+nm.value.trim():"")+(bn.value.trim()?"\n"+bn.value.trim():"")+"\n\n#site-bann-leb-suay-eb5b";
 const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()};
 </script></body></html>
