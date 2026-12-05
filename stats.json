@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:29:38.708Z",
+  "updatedAt": "2026-12-05T17:30:16.614Z",
   "countingSince": "2026-12-06",
   "totals": {
     "siteViews": 5,
@@ -13,11 +13,10 @@
     "confirmed": 3,
     "paid": 2,
     "sites": 9,
-    "leads": 7
+    "leads": 5
   },
   "leadsBySource": {
     "WhatsApp напрямую": 3,
-    "Instagram": 2,
     "приглашение": 1,
     "сайты": 1
   },
