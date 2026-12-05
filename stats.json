@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-12-05T17:34:23.060Z",
+  "updatedAt": "2026-12-05T17:57:16.550Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 5,
+    "siteViews": 7,
     "siteVisits": 4,
-    "socialViews": 3874,
+    "socialViews": 3877,
     "likes": 63,
     "posts": 24,
-    "followers": 513,
+    "followers": 521,
+    "comments": 4,
     "waContacts": 3,
     "requests": 4,
     "confirmed": 3,
