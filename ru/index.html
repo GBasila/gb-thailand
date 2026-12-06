@@ -529,7 +529,7 @@ var p=document.getElementById("live-note");p.textContent=n;p.style.whiteSpace="p
   addEventListener('scroll',function(){ h.classList.toggle('solid', scrollY > 60) },{passive:true});
   var links=[].slice.call(document.querySelectorAll('nav a'));
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+e.target.id) }) } }) },{rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(function(a){ var t=document.querySelector(a.getAttribute('href')); if(t) io.observe(t) });
+  links.forEach(function(a){ var hr=a.getAttribute('href')||''; if(hr.charAt(0)!=='#') return; var t=document.querySelector(hr); if(t) io.observe(t) });
   // copy reg no
   document.querySelectorAll('.copy').forEach(function(b){ b.onclick=function(){ try{ navigator.clipboard.writeText(b.dataset.copy); b.textContent='Скопировано' }catch(e){} } });
   // price calculator
