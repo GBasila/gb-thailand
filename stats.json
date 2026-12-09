@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T20:21:21.445Z",
+  "updatedAt": "2026-12-09T08:47:54.910Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 63,
-    "siteVisits": 54,
-    "socialViews": 6002,
-    "likes": 92,
-    "posts": 36,
-    "followers": 777,
+    "siteViews": 64,
+    "siteVisits": 55,
+    "socialViews": 6321,
+    "likes": 97,
+    "posts": 38,
+    "followers": 786,
     "comments": 4,
     "waContacts": 3,
     "requests": 4,
@@ -25,7 +25,7 @@
   "countries": [
     [
       "US",
-      22
+      23
     ],
     [
       "TH",
@@ -57,7 +57,7 @@
     ]
   ],
   "sources": {
-    "direct": 28,
+    "direct": 29,
     "ig": 15,
     "fb": 11
   }
