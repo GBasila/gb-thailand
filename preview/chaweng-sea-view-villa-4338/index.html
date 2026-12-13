@@ -103,6 +103,17 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 <details><summary>Are the dates up to date?</summary><p>On the live site each calendar is synced with Airbnb, so booked nights are blocked automatically.</p></details>
 <details><summary>Can I book more than one apartment for a group?</summary><p>Yes — mention it in your message and the host will check dates for all of them.</p></details>
 </div></section>
+<section id="gbreviews" hidden aria-label="Guest reviews"></section>
+<script id="gbreviews-js">(function(){var S=document.getElementById("gbreviews");if(!S)return;
+fetch("reviews.json?t="+Math.floor(Date.now()/6e5)).then(function(r){return r.ok?r.json():null}).then(function(d){var L=d&&d.reviews;if(!L||!L.length)return;
+var st=document.createElement("style");st.textContent="#gbreviews{padding:70px 0 30px}#gbreviews .gw{max-width:1180px;margin:0 auto;padding:0 18px}#gbreviews h2{font-size:clamp(30px,4vw,42px);margin-bottom:6px;color:var(--ink,#13232b)}#gbreviews .gs{color:var(--muted,#5f6f76);margin-bottom:22px}#gbreviews .gg{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}#gbreviews .gc{background:var(--paper,#fff);border:1px solid var(--line,#e6ddcf);border-radius:18px;padding:20px}#gbreviews .gst{color:var(--gold,#d9a35a);font-size:18px;letter-spacing:2px}#gbreviews .gt{margin:10px 0 12px;white-space:pre-line;color:var(--ink,#13232b)}#gbreviews .gn{font-size:14px;color:var(--muted,#5f6f76)}#gbreviews .gn b{color:var(--ink,#13232b)}";
+document.head.appendChild(st);var w=document.createElement("div");w.className="gw";var h=document.createElement("h2");h.textContent="Guest reviews";w.appendChild(h);
+var sum=L.reduce(function(a,r){return a+(+r.stars||0)},0)/L.length,sub=document.createElement("p");sub.className="gs";sub.textContent="★ "+sum.toFixed(1)+" · "+L.length+(L.length>1?" reviews from guests who stayed here":" review from a guest who stayed here");w.appendChild(sub);
+var g=document.createElement("div");g.className="gg";L.slice(0,12).forEach(function(r){var n=Math.max(1,Math.min(5,+r.stars||0)),c=document.createElement("div");c.className="gc";
+var s=document.createElement("div");s.className="gst";s.textContent="★★★★★".slice(0,n)+"☆☆☆☆☆".slice(0,5-n);s.setAttribute("aria-label",n+" out of 5");c.appendChild(s);
+if(r.text){var t=document.createElement("p");t.className="gt";t.textContent=r.text;c.appendChild(t)}
+var nm=document.createElement("div");nm.className="gn";var b=document.createElement("b");b.textContent=r.name||"Guest";nm.appendChild(b);if(r.date)nm.appendChild(document.createTextNode(" · "+r.date));c.appendChild(nm);g.appendChild(c)});
+w.appendChild(g);S.appendChild(w);S.hidden=false}).catch(function(){})})();</script>
 <section style="padding-top:10px"><div class="cta rv"><h2>Planning a stay in Koh Samui?</h2><p>Tell the host your dates and number of guests — you'll get an answer on WhatsApp.</p><a class="btn" href="#stays">Choose a stay</a></div></section>
 <footer>Chaweng Sea View Villa · Koh Samui, Thailand · website by GB Management</footer>
 <div class="modal" id="m"><div class="box"><button class="x" id="mx" aria-label="Close">×</button><img class="big" id="mbig" alt=""><div class="thumbs" id="mth"></div>
