@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T10:32:23.525Z",
+  "updatedAt": "2026-12-13T22:32:23.178Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 98,
-    "siteVisits": 85,
-    "socialViews": 8758,
-    "likes": 115,
-    "posts": 54,
-    "followers": 901,
+    "siteViews": 100,
+    "siteVisits": 87,
+    "socialViews": 9140,
+    "likes": 120,
+    "posts": 56,
+    "followers": 918,
     "comments": 4,
     "waContacts": 3,
     "requests": 4,
@@ -29,7 +29,7 @@
     ],
     [
       "TH",
-      28
+      30
     ],
     [
       "IE",
@@ -57,7 +57,7 @@
     ]
   ],
   "sources": {
-    "direct": 44,
+    "direct": 46,
     "ig": 21,
     "fb": 19,
     "gbmanagementthailand.com": 1
