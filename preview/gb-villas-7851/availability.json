@@ -1,7 +1,16 @@
 {
  "site": "GB Villas (preview)",
  "busy": [],
- "sources": [],
- "listings": {},
- "updated": "2026-12-15T11:25:58.629Z"
+ "sources": [
+  "Direct bookings"
+ ],
+ "listings": {
+  "1003": [
+   {
+    "start": "2026-12-23",
+    "end": "2026-12-29"
+   }
+  ]
+ },
+ "updated": "2026-12-15T14:21:02.909Z"
 }
