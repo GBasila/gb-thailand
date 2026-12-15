@@ -183,5 +183,40 @@
   "wow": 9,
   "screenshot": false,
   "child_face": false
+ },
+ "img/1005/00.jpg": {
+  "desc": "Luxury multi-level villa with infinity pool at sunset",
+  "kind": "exterior",
+  "wow": 10,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1005/01.jpg": {
+  "desc": "Luxury infinity pool villa terrace with ocean panoramic view",
+  "kind": "pool",
+  "wow": 10,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1005/02.jpg": {
+  "desc": "Person floating on watermelon inflatable in infinity pool overlooking ocean",
+  "kind": "pool",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1005/03.jpg": {
+  "desc": "Open-plan living room with panoramic night sea and mountain view",
+  "kind": "interior",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1005/04.jpg": {
+  "desc": "Luxury bedroom with panoramic ocean and coastline view",
+  "kind": "bedroom",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
  }
 }
