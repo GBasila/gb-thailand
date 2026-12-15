@@ -1,27 +1,152 @@
 {
- "img/home/03.jpg": {
-  "desc": "Modern kitchen with wood cabinets and black countertops",
-  "kind": "interior",
-  "wow": 4
+ "img/1001/00.jpg": {
+  "desc": "Pool terrace with an ocean view",
+  "kind": "pool",
+  "wow": 9
  },
- "img/home/01.jpg": {
-  "desc": "Dark living room with panoramic sliding doors ocean view",
+ "img/1001/01.jpg": {
+  "desc": "Pool above the bay",
+  "kind": "pool",
+  "wow": 8
+ },
+ "img/1001/02.jpg": {
+  "desc": "Living area opening to the ocean view",
+  "kind": "view",
+  "wow": 7
+ },
+ "img/1001/03.jpg": {
+  "desc": "Open living room with a sea view",
   "kind": "interior",
   "wow": 6
  },
- "img/home/00.jpg": {
-  "desc": "Modern living room with panoramic ocean and pool view",
+ "img/1001/04.jpg": {
+  "desc": "Living room",
   "kind": "interior",
+  "wow": 5
+ },
+ "img/1001/05.jpg": {
+  "desc": "Dining area",
+  "kind": "interior",
+  "wow": 4
+ },
+ "img/1001/06.jpg": {
+  "desc": "Bedroom with garden view",
+  "kind": "bedroom",
+  "wow": 5
+ },
+ "img/1001/07.jpg": {
+  "desc": "Bedroom",
+  "kind": "bedroom",
+  "wow": 4
+ },
+ "img/1002/00.jpg": {
+  "desc": "Pool terrace with an ocean view",
+  "kind": "pool",
+  "wow": 9
+ },
+ "img/1002/01.jpg": {
+  "desc": "Pool and ocean view",
+  "kind": "pool",
+  "wow": 9
+ },
+ "img/1002/02.jpg": {
+  "desc": "Living room in the evening",
+  "kind": "interior",
+  "wow": 6
+ },
+ "img/1002/03.jpg": {
+  "desc": "Living and dining area",
+  "kind": "interior",
+  "wow": 5
+ },
+ "img/1002/04.jpg": {
+  "desc": "Dining table",
+  "kind": "interior",
+  "wow": 4
+ },
+ "img/1002/05.jpg": {
+  "desc": "Bedroom",
+  "kind": "bedroom",
+  "wow": 4
+ },
+ "img/1002/06.jpg": {
+  "desc": "Bedroom",
+  "kind": "bedroom",
+  "wow": 4
+ },
+ "img/1002/07.jpg": {
+  "desc": "Bedroom terrace among the palms",
+  "kind": "terrace",
+  "wow": 5
+ },
+ "img/1003/00.jpg": {
+  "desc": "Pool terrace with an ocean view",
+  "kind": "pool",
+  "wow": 9
+ },
+ "img/1003/01.jpg": {
+  "desc": "The villa on Lamai Hill at dusk",
+  "kind": "aerial",
+  "wow": 8
+ },
+ "img/1003/02.jpg": {
+  "desc": "Living room with an ocean view",
+  "kind": "view",
   "wow": 7
  },
- "img/home/04.jpg": {
-  "desc": "Modern open-plan living area with teal accent walls and staircase",
+ "img/1003/03.jpg": {
+  "desc": "Dining area and kitchen",
   "kind": "interior",
   "wow": 5
  },
- "img/home/02.jpg": {
-  "desc": "Open plan dining kitchen living room teal accent walls",
+ "img/1003/04.jpg": {
+  "desc": "Bedroom with a view over the bay",
+  "kind": "bedroom",
+  "wow": 6
+ },
+ "img/1003/05.jpg": {
+  "desc": "Bedroom with an ocean view",
+  "kind": "bedroom",
+  "wow": 6
+ },
+ "img/1003/06.jpg": {
+  "desc": "Bathroom with a bathtub",
   "kind": "interior",
-  "wow": 5
+  "wow": 4
+ },
+ "img/1003/07.jpg": {
+  "desc": "The villa at dusk",
+  "kind": "exterior",
+  "wow": 7
+ },
+ "img/x-chaweng/04.jpg": {
+  "desc": "Modern kitchen with light wood cabinets and black countertops",
+  "kind": "interior",
+  "wow": 5,
+  "screenshot": false
+ },
+ "img/x-chaweng/03.jpg": {
+  "desc": "Open-plan dining kitchen living room with teal walls ocean view",
+  "kind": "interior",
+  "wow": 7,
+  "screenshot": false
+ },
+ "img/x-chaweng/02.jpg": {
+  "desc": "Bedroom with floor-to-ceiling glass doors opening to turquoise ocean view",
+  "kind": "bedroom",
+  "wow": 9,
+  "screenshot": false
+ },
+ "img/x-chaweng/01.jpg": {
+  "desc": "Modern living room with panoramic sliding doors ocean view pool",
+  "kind": "interior",
+  "wow": 8,
+  "screenshot": false
+ },
+ "img/x-chaweng/00.jpg": {
+  "desc": "Infinity pool overlooking turquoise ocean through lush tropical trees",
+  "kind": "pool",
+  "wow": 9,
+  "screenshot": false
  }
 }
