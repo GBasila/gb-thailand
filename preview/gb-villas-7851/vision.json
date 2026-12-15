@@ -148,5 +148,40 @@
   "kind": "pool",
   "wow": 9,
   "screenshot": false
+ },
+ "img/1004/01.jpg": {
+  "desc": "Infinity pool terrace with sunset ocean view and pink lighting",
+  "kind": "pool",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1004/02.jpg": {
+  "desc": "Bright living room with ocean view, white sofas, Netflix TV",
+  "kind": "interior",
+  "wow": 8,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1004/00.jpg": {
+  "desc": "Luxury multi-level villa with infinity pool and glass balconies",
+  "kind": "aerial",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1004/03.jpg": {
+  "desc": "Luxury multi-level villa with infinity pool built into hillside",
+  "kind": "aerial",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1004/04.jpg": {
+  "desc": "Luxury villa living room with panoramic ocean and hillside views",
+  "kind": "interior",
+  "wow": 9,
+  "screenshot": false,
+  "child_face": false
  }
 }
