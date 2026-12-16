@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//GB Management Thailand//Direct bookings//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Joe Sasiri · Villas & Concierge (preview) — direct bookings
+BEGIN:VEVENT
+UID:e6966e@gb-direct
+DTSTAMP:20261216T083144Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270114
+SUMMARY:Direct booking (not available)
+END:VEVENT
+END:VCALENDAR
