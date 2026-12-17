@@ -107,7 +107,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 <footer>Malta Island Stays · Malta · website preview by GB Management</footer>
 <div class="modal" id="m"><div class="box"><button class="x" id="mx" aria-label="Close">×</button><img class="big" id="mbig" alt=""><div class="thumbs" id="mth"></div>
 <div class="mb"><div><div class="meta" id="mmeta"></div><h3 id="mt"></h3><ul class="specs" id="msp" style="margin-top:10px"></ul><p class="note">Photos from the owner's listing.</p></div>
-<div class="form"><b>Request dates</b><label>Check-in</label><input type="date" id="ci"><label>Check-out</label><input type="date" id="co"><label>Guests</label><select id="gu"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+<div class="form"><b>Request dates</b><label>Check-in</label><input type="date" id="ci"><label>Check-out</label><input type="date" id="co"><label>Guests</label><select id="gu"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><label>Occasion (optional)</label><select id="oc"><option value="">—</option><option>Holiday</option><option>Family trip</option><option>Friends trip</option><option>Birthday</option><option>Honeymoon / anniversary</option><option>Work trip</option></select><label>Budget per night (optional)</label><input id="bu" inputmode="numeric" placeholder="e.g. ฿15,000"><label class="fx"><input type="checkbox" id="fx" style="width:auto;margin-right:6px">My dates are flexible</label>
 <p id="av" class="av"></p><button class="btn" id="send">Send request on WhatsApp</button><p class="note">Opens a WhatsApp chat with the host, with the stay and dates filled in.</p></div></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
@@ -135,7 +135,8 @@ function chk(){if(!av)return;av.className="av";av.textContent="";if(!AV||!cur||!
  const n=Math.round((new Date(co.value)-new Date(ci.value))/864e5),est=cur.pn?" · ≈ "+cur.ps+(cur.pn*n)+" for "+n+" night"+(n>1?"s":"")+" (the host confirms the final price)":"";
  if(hit){av.classList.add("busy");av.textContent="❌ Booked "+hit.start+" → "+hit.end+" — try other dates"}else{av.classList.add("free");av.textContent="✅ Available for your dates"+est}}
 ci.onchange=co.onchange=chk;
-document.getElementById("send").onclick=()=>{const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value+"\n\n#site-malta-island-stays-4338";
+function gbxF(){var g=function(i){var e=document.getElementById(i);return e?String(e.value||"").trim():""},o=g("oc"),b=g("bu"),f=document.getElementById("fx");return(o?"\nOccasion: "+o.slice(0,40):"")+(b?"\nBudget per night: "+b.slice(0,40):"")+(f&&f.checked?"\nMy dates are flexible":"")}
+document.getElementById("send").onclick=()=>{const msg="Hi! I'd like to book: "+cur.t+(ci.value?"\nCheck-in: "+ci.value:"")+(co.value?"\nCheck-out: "+co.value:"")+"\nGuests: "+gu.value+gbxF()+"\n\n#site-malta-island-stays-4338";
 if(WA){const a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg+(window.GBSRC||""));a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();return} // (page has its own open(), so no window.open)
 const el=document.getElementById("toast");el.textContent="Preview: on your live site this sends to your WhatsApp → “"+msg.replace(/\n/g," · ")+"”";el.classList.add("on");setTimeout(()=>el.classList.remove("on"),6000)};
 // deep link from the WhatsApp assistant: …/?ci=YYYY-MM-DD&co=YYYY-MM-DD#apt-<listingId> opens that apartment with the dates
