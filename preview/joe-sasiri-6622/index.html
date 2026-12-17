@@ -159,7 +159,7 @@ function el(t,a,txt){var e=document.createElement(t);for(var k in a||{})e.setAtt
 function icon(n){for(var i=0;i<IC.length;i++)if(new RegExp(IC[i][0],"i").test(n))return IC[i][1];return BELL}
 function field(f,lab,inp){var w=el("div");w.appendChild(el("label",{},lab));w.appendChild(inp);f.appendChild(w);return inp}
 function card(s){var c=el("article",{"class":"gbs-c",id:"svc-"+s.id}),t=el("div",{"class":"gbs-t"}),i=el("span",{"class":"gbs-i","aria-hidden":"true"});
- i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));if(s.priceText)tx.appendChild(el("p",{"class":"gbs-p"},s.priceText));if(s.includes&&s.includes.length){c.className+=" gbs-big";var ul=el("ul",{"class":"gbs-ul"});s.includes.forEach(function(x){ul.appendChild(el("li",{},x))});tx.appendChild(ul)}
+ i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.group==="realestate"?"property":s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));if(s.priceText)tx.appendChild(el("p",{"class":"gbs-p"},s.priceText));if(s.includes&&s.includes.length){c.className+=" gbs-big";var ul=el("ul",{"class":"gbs-ul"});s.includes.forEach(function(x){ul.appendChild(el("li",{},x))});tx.appendChild(ul)}
  tx.appendChild(el("p",{"class":"gbs-n"},N.length?"We'll ask for: "+N.map(function(x){return LAB[x]}).join(", "):"Tell us what you need"));
  var b=el("button",{"class":"btn",type:"button","aria-label":"Request: "+s.name},"Request");t.appendChild(i);t.appendChild(tx);t.appendChild(b);c.appendChild(t);
  var f=el("div",{"class":"gbs-f"}),v={};c.appendChild(f);
