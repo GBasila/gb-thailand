@@ -117,3 +117,7 @@ footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:
 .float-line { bottom:88px; background:#06C755 }
 .btn-line { background:#06C755; color:#fff }
 .btn-line:hover { background:#05a548 }
+:lang(zh) body { font-family:Manrope, "Noto Sans SC", system-ui, sans-serif; line-height:1.75 }
+:lang(zh) h1, :lang(zh) h2, :lang(zh) h3, :lang(zh) .logo, :lang(zh) .pricebox .price, :lang(zh) .pricebox .name { font-family:"Tenor Sans", "Noto Sans SC", Georgia, serif }
+:lang(zh) .eyebrow, :lang(zh) .badge, :lang(zh) .req .h, :lang(zh) .blocks .card .lbl { font-family:"JetBrains Mono", "Noto Sans SC", monospace; letter-spacing:.06em }
+:lang(zh) .phero h1 { line-height:1.3 } :lang(zh) h2 { line-height:1.35 } :lang(zh) .card h3 { line-height:1.4 }
