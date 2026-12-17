@@ -79,7 +79,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 .inc{font-size:13px;color:var(--muted);margin-top:6px}
 .logo .tl{display:block;margin:2px 0 0;font-size:10px;letter-spacing:.24em;line-height:1.2}@media(max-width:620px){.logo .tl{display:block}}.logo{line-height:1.1}</style><script>window.GBKEY="joe-sasiri-6622"</script><script>(function(){try{var k="gbsrc",u=new URLSearchParams(location.search),s=u.get("src")||u.get("utm_source"),cur=s,r=document.referrer,ext=null,norm=function(x){return String(x).toLowerCase().replace(/[^a-z0-9.-]/g,"").slice(0,30)};if(r&&r.indexOf(location.hostname)<0){try{var h=new URL(r).hostname;ext=/instagram/.test(h)?"ig":/facebook|fb\./.test(h)?"fb":/google\./.test(h)?"google":/line\.me|naver/.test(h)?"line":/tiktok/.test(h)?"tiktok":/bing|yahoo|duckduck/.test(h)?"search":h.replace(/^www\./,"")}catch(e){}}if(!cur)cur=ext;if(s)localStorage.setItem(k,norm(s));else if(ext&&!localStorage.getItem(k))localStorage.setItem(k,norm(ext));window.GBSRC=" #from-"+(localStorage.getItem(k)||"direct");/*gbhit*/var m=location.pathname.match(/^\/preview\/([a-z0-9-]+)/),key=window.GBKEY||(m?m[1]:/(^|\.)gbmanagementthailand\.com$/.test(location.hostname)?"main":location.hostname.replace(/^www\./,"").replace(/[^a-z0-9]+/gi,"-").toLowerCase()),v=!sessionStorage.getItem("gbv");sessionStorage.setItem("gbv","1");var q="https://wa.gbmanagementthailand.com/hit?s="+encodeURIComponent(key)+"&p="+encodeURIComponent(location.pathname.slice(0,120))+(v?"&v=1&src="+encodeURIComponent(norm(cur||"direct")):"");if(navigator.sendBeacon)navigator.sendBeacon(q);else(new Image).src=q}catch(e){window.GBSRC=window.GBSRC||""}})();</script></head><body>
 <div class="demo">Villas in Koh Samui · book on WhatsApp · by GB Management</div>
-<header id="hd"><div class="wrap"><div class="logo">Joe Sasiri<small class="tl">Your concierge</small></div><nav><a href="#stays">Stays</a><a href="#services" data-gbs-nav hidden>Services</a><a href="#why">How it works</a><a href="#faq">FAQ</a><a class="btn" href="#stays">Check dates</a></nav></div></header>
+<header id="hd"><div class="wrap"><div class="logo">Joe Sasiri<small class="tl">Your concierge</small></div><nav><a href="#stays">Stays</a><a href="#services" data-gbs-nav hidden>Services</a><a href="#owners" data-gbs-nav="owners" hidden>For owners</a><a href="#realestate" data-gbs-nav="realestate" hidden>Real estate</a><a href="#why">How it works</a><a href="#faq">FAQ</a><a class="btn" href="#stays">Check dates</a></nav></div></header>
 <section class="hero" style="padding:0">
 <img class="fr on" src="img/1001/00.jpg" alt="Pool terrace with an ocean view">
 <img class="fr" src="img/1002/00.jpg" alt="Pool terrace with an ocean view" loading="lazy">
@@ -130,6 +130,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 .gbs-i{width:40px;height:40px;border-radius:50%;background:var(--sea,#0f3b4c);color:#fff;display:grid;place-items:center;flex:none}
 .gbs-i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .gbs-n{font-size:12.5px;line-height:1.35;color:var(--muted,#5f6f76);margin:4px 0 0}
+.gbs-p{font-weight:700;font-size:14px;color:var(--accent,#0f6b5c);margin:4px 0 0}.gbs-ul{margin:8px 0 2px;padding-left:18px;font-size:13px;line-height:1.45;color:var(--ink,#13232b)}.gbs-ul li{margin:2px 0}.gbs.gbs-alt{background:rgba(15,107,92,.05)}
 .gbs-t .btn{flex:none;padding:9px 16px;font-size:13px}
 .gbs-f{display:none;margin-top:6px}.gbs-c.open .gbs-f{display:block}.gbs-c.open .gbs-t .btn{display:none}
 .gbs-f label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted,#5f6f76);margin-top:10px}
@@ -144,6 +145,13 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 <p class="gbs-sub">Need something during your stay? Pick a service and send a request — we confirm it with you on WhatsApp.</p>
 <div class="gbs-g" id="gbs-g"></div>
 <p class="gbs-note">Every request is confirmed personally on WhatsApp before anything is booked.</p></div></section>
+<section class="gbs gbs-alt" id="owners" hidden><div class="wrap"><h2 class="gbs-h">Villa support for owners</h2>
+<p class="gbs-sub">Flexible help for villa owners and property managers — choose only what you need.</p>
+<div class="gbs-g" id="gbs-go"></div></div></section>
+<section class="gbs" id="realestate" hidden><div class="wrap"><h2 class="gbs-h">Real estate</h2>
+<p class="gbs-sub">Buying, selling or renting long-term? Tell us what you're looking for and we'll come back to you on WhatsApp.</p>
+<div class="gbs-g" id="gbs-gr"></div>
+<p class="gbs-note">Property listings will appear here soon.</p></div></section>
 <script id="gbs-js">(function(){var KEY="joe-sasiri-6622-concierge",WA="66632287050",MSG="Hi! I'd like to request a service — Joe Sasiri",IC=[["airport|transfer|pick-?up|taxi|driver","\u003cpath d=\"M12 2.8c.8 0 1.4.8 1.4 2v4.6l7 4.1v1.8l-7-2.1v4.4l2 1.6v1.4L12 19.9l-3.4.7v-1.4l2-1.6v-4.4l-7 2.1v-1.8l7-4.1V4.8c0-1.2.6-2 1.4-2z\"/>"],["boat|island|snorkel|yacht|sail|trip|tour|excursion","\u003cpath d=\"M3 15.5h18l-2.6 4.5H5.6zM6 15.5V11h12v4.5M9 11V7.5h6V11M12 7.5V4\"/>"],["car|scooter|bike|motor|rental|rent\\b","\u003cpath d=\"M5 16.5V12l1.8-4.5A2 2 0 0 1 8.7 6h6.6a2 2 0 0 1 1.9 1.5L19 12v4.5zM5 12h14M7.5 16.5V19M16.5 16.5V19\"/>"],["chef|cook|dinner|breakfast|bbq|meal|food","\u003cpath d=\"M7 3v18M4.5 3v5a2.5 2.5 0 0 0 5 0V3M17 21V3c-2 1.5-3 4-3 7.5h3\"/>"],["clean|housekeep|maid|laundry","\u003cpath d=\"M11 3.5l1.6 4.4 4.4 1.6-4.4 1.6L11 15.5l-1.6-4.4L5 9.5l4.4-1.6z\"/>\u003cpath d=\"M18 14.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z\"/>"],["viewing|property|real estate|buy|sale|invest","\u003cpath d=\"M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5\"/>"],["massage|spa|yoga|wellness","\u003cpath d=\"M12 21c-4-2.5-7-6-7-10a7 7 0 0 1 7 4 7 7 0 0 1 7-4c0 4-3 7.5-7 10z\"/>"]],BELL="\u003cpath d=\"M4 17.5h16M5.5 17.5a6.5 6.5 0 0 1 13 0M12 11V9.5M10.5 9.5h3\"/>";
 var sec=document.getElementById("services"),g=document.getElementById("gbs-g");if(!sec||!g)return;
 var LAB={date:"day",time:"time",people:"number of people",pickup:"pickup place",details:"details"};
@@ -151,7 +159,7 @@ function el(t,a,txt){var e=document.createElement(t);for(var k in a||{})e.setAtt
 function icon(n){for(var i=0;i<IC.length;i++)if(new RegExp(IC[i][0],"i").test(n))return IC[i][1];return BELL}
 function field(f,lab,inp){var w=el("div");w.appendChild(el("label",{},lab));w.appendChild(inp);f.appendChild(w);return inp}
 function card(s){var c=el("article",{"class":"gbs-c",id:"svc-"+s.id}),t=el("div",{"class":"gbs-t"}),i=el("span",{"class":"gbs-i","aria-hidden":"true"});
- i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));
+ i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));if(s.priceText)tx.appendChild(el("p",{"class":"gbs-p"},s.priceText));if(s.includes&&s.includes.length){var ul=el("ul",{"class":"gbs-ul"});s.includes.forEach(function(x){ul.appendChild(el("li",{},x))});tx.appendChild(ul)}
  tx.appendChild(el("p",{"class":"gbs-n"},N.length?"We'll ask for: "+N.map(function(x){return LAB[x]}).join(", "):"Tell us what you need"));
  var b=el("button",{"class":"btn",type:"button","aria-label":"Request: "+s.name},"Request");t.appendChild(i);t.appendChild(tx);t.appendChild(b);c.appendChild(t);
  var f=el("div",{"class":"gbs-f"}),v={};c.appendChild(f);
@@ -171,13 +179,15 @@ function card(s){var c=el("article",{"class":"gbs-c",id:"svc-"+s.id}),t=el("div"
   var a=document.createElement("a");a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(m+(window.GBSRC||""));a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()};
  return c}
 fetch("https://wa.gbmanagementthailand.com"+"/api/slots/"+KEY+"?days=14",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
- var S=(j&&j.kind==="concierge"&&Array.isArray(j.services)?j.services:[]).filter(function(s){return s&&s.name&&!(s.id==="req"&&s.name==="Request")});
+ var A=(j&&j.kind==="concierge"&&Array.isArray(j.services)?j.services:[]).filter(function(s){return s&&s.name&&!(s.id==="req"&&s.name==="Request")});
+ var S=A.filter(function(s){return !s.group}),O=A.filter(function(s){return s.group==="owners"}),R=A.filter(function(s){return s.group==="realestate"});
+ [[O,"owners","gbs-go"],[R,"realestate","gbs-gr"]].forEach(function(x){var b=document.getElementById(x[1]),gg=document.getElementById(x[2]);if(!x[0].length||!b||!gg)return;x[0].forEach(function(s){gg.appendChild(card(s))});b.hidden=false;document.querySelectorAll('[data-gbs-nav="'+x[1]+'"]').forEach(function(a){a.hidden=false})});
  if(!S.length)return;
  S.forEach(function(s){g.appendChild(card(s))});
  g.appendChild(card({id:"other",name:"Something else?",needs:["date","details"]}));
- sec.hidden=false;document.querySelectorAll("[data-gbs-nav]").forEach(function(a){a.hidden=false});
+ sec.hidden=false;document.querySelectorAll("[data-gbs-nav]:not([data-gbs-nav=owners]):not([data-gbs-nav=realestate])").forEach(function(a){a.hidden=false});
  var h=location.hash.match(/^#svc-([a-z0-9]{1,12})$/);if(h){var c=document.getElementById("svc-"+h[1]);if(c){c.classList.add("open");setTimeout(function(){c.scrollIntoView({block:"start"})},50)}}
- else if(location.hash==="#services")setTimeout(function(){sec.scrollIntoView({block:"start"})},50);
+ else if(/^#(services|owners|realestate)$/.test(location.hash)){var q=document.getElementById(location.hash.slice(1));if(q&&!q.hidden)setTimeout(function(){q.scrollIntoView({block:"start"})},50)}
 }).catch(function(){})})();</script>
 <!--gbsvc:end-->
 <!--gbx:start-->
