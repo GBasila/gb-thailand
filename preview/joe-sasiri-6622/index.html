@@ -130,7 +130,7 @@ footer{padding:34px 0 60px;color:var(--muted);font-size:13px;text-align:center}
 .gbs-i{width:40px;height:40px;border-radius:50%;background:var(--sea,#0f3b4c);color:#fff;display:grid;place-items:center;flex:none}
 .gbs-i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .gbs-n{font-size:12.5px;line-height:1.35;color:var(--muted,#5f6f76);margin:4px 0 0}
-.gbs-p{font-weight:700;font-size:14px;color:var(--accent,#0f6b5c);margin:4px 0 0}.gbs-ul{margin:8px 0 2px;padding-left:18px;font-size:13px;line-height:1.45;color:var(--ink,#13232b)}.gbs-ul li{margin:2px 0}.gbs.gbs-alt{background:rgba(15,107,92,.05)}
+.gbs-p{font-weight:700;font-size:14px;color:var(--accent,#0f6b5c);margin:4px 0 0}.gbs-ul{margin:8px 0 2px;padding-left:18px;font-size:13px;line-height:1.45;color:var(--ink,#13232b)}.gbs-ul li{margin:2px 0}.gbs.gbs-alt{background:rgba(15,107,92,.05)}.gbs-big .gbs-t{flex-wrap:wrap;align-items:flex-start}.gbs-big .gbs-t>.btn{flex-basis:100%;margin-top:4px}
 .gbs-t .btn{flex:none;padding:9px 16px;font-size:13px}
 .gbs-f{display:none;margin-top:6px}.gbs-c.open .gbs-f{display:block}.gbs-c.open .gbs-t .btn{display:none}
 .gbs-f label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted,#5f6f76);margin-top:10px}
@@ -159,7 +159,7 @@ function el(t,a,txt){var e=document.createElement(t);for(var k in a||{})e.setAtt
 function icon(n){for(var i=0;i<IC.length;i++)if(new RegExp(IC[i][0],"i").test(n))return IC[i][1];return BELL}
 function field(f,lab,inp){var w=el("div");w.appendChild(el("label",{},lab));w.appendChild(inp);f.appendChild(w);return inp}
 function card(s){var c=el("article",{"class":"gbs-c",id:"svc-"+s.id}),t=el("div",{"class":"gbs-t"}),i=el("span",{"class":"gbs-i","aria-hidden":"true"});
- i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));if(s.priceText)tx.appendChild(el("p",{"class":"gbs-p"},s.priceText));if(s.includes&&s.includes.length){var ul=el("ul",{"class":"gbs-ul"});s.includes.forEach(function(x){ul.appendChild(el("li",{},x))});tx.appendChild(ul)}
+ i.innerHTML='<svg viewBox="0 0 24 24">'+icon(s.name)+"</svg>";var N=(s.needs||[]).filter(function(x){return LAB[x]}),tx=el("div",{"class":"gbs-tx"});tx.appendChild(el("h3",{},s.name));if(s.priceText)tx.appendChild(el("p",{"class":"gbs-p"},s.priceText));if(s.includes&&s.includes.length){c.className+=" gbs-big";var ul=el("ul",{"class":"gbs-ul"});s.includes.forEach(function(x){ul.appendChild(el("li",{},x))});tx.appendChild(ul)}
  tx.appendChild(el("p",{"class":"gbs-n"},N.length?"We'll ask for: "+N.map(function(x){return LAB[x]}).join(", "):"Tell us what you need"));
  var b=el("button",{"class":"btn",type:"button","aria-label":"Request: "+s.name},"Request");t.appendChild(i);t.appendChild(tx);t.appendChild(b);c.appendChild(t);
  var f=el("div",{"class":"gbs-f"}),v={};c.appendChild(f);
