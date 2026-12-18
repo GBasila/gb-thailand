@@ -1,0 +1,37 @@
+{
+ "img/home/02.jpg": {
+  "desc": "Wall-mounted air conditioning unit in empty white room",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/01.jpg": {
+  "desc": "Midea split air conditioner mounted on brick wall",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/04.jpg": {
+  "desc": "Samsung wall-mounted air conditioning unit in bare room",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/00.jpg": {
+  "desc": "Four Zonova air conditioning outdoor units mounted on balcony wall",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/03.jpg": {
+  "desc": "AC outdoor unit sitting on flat rooftop",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ }
+}
