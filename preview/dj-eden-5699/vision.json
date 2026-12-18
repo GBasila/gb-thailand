@@ -1,0 +1,37 @@
+{
+ "img/1399065114622951948/01.jpg": {
+  "desc": "Attic bedroom with A-frame ceiling beams and wooden bed",
+  "kind": "bedroom",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1399065114622951948/00.jpg": {
+  "desc": "Modern living room with sliding doors to small patio at night",
+  "kind": "interior",
+  "wow": 5,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1399065114622951948/04.jpg": {
+  "desc": "Porch entrance with potted plants, glass door, thatched roof",
+  "kind": "exterior",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1399065114622951948/03.jpg": {
+  "desc": "Wall-mounted TV displaying lionfish, shelf with clock and decor",
+  "kind": "interior",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/1399065114622951948/02.jpg": {
+  "desc": "White A-frame villa with thatched porch, two chairs, AC units",
+  "kind": "exterior",
+  "wow": 5,
+  "screenshot": false,
+  "child_face": false
+ }
+}
