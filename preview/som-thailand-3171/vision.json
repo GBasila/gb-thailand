@@ -1,0 +1,37 @@
+{
+ "img/home/04.jpg": {
+  "desc": "Black TV remote control on woven surface",
+  "kind": "other",
+  "wow": 1,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/02.jpg": {
+  "desc": "Smart TV mounted on wall showing home screen interface",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/03.jpg": {
+  "desc": "Smart TV screen showing app recommendation menu interface",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/00.jpg": {
+  "desc": "Smart TV mounted on wall showing home screen interface",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/home/01.jpg": {
+  "desc": "Smart TV mounted on wall showing home screen interface",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ }
+}
