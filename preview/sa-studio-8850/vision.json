@@ -1,37 +1,58 @@
 {
- "img/home/02.jpg": {
-  "desc": "Wall-mounted air conditioning unit in empty white room",
-  "kind": "screenshot",
-  "wow": 0,
-  "screenshot": true,
+ "img/home/00.jpg": {
+  "desc": "Clean white split AC unit mounted on a brick-style feature wall",
+  "kind": "checked",
+  "wow": 8,
+  "screenshot": false,
   "child_face": false
  },
  "img/home/01.jpg": {
-  "desc": "Midea split air conditioner mounted on brick wall",
-  "kind": "screenshot",
-  "wow": 0,
-  "screenshot": true,
+  "desc": "Technician connecting an outdoor air conditioning unit",
+  "kind": "checked",
+  "wow": 7,
+  "screenshot": false,
   "child_face": false
  },
- "img/home/04.jpg": {
-  "desc": "Samsung wall-mounted air conditioning unit in bare room",
-  "kind": "screenshot",
-  "wow": 0,
-  "screenshot": true,
-  "child_face": false
- },
- "img/home/00.jpg": {
-  "desc": "Four Zonova air conditioning outdoor units mounted on balcony wall",
-  "kind": "screenshot",
-  "wow": 0,
-  "screenshot": true,
+ "img/home/02.jpg": {
+  "desc": "Gree outdoor unit wall-mounted on brackets on a tidy terrace",
+  "kind": "checked",
+  "wow": 7,
+  "screenshot": false,
   "child_face": false
  },
  "img/home/03.jpg": {
-  "desc": "AC outdoor unit sitting on flat rooftop",
-  "kind": "screenshot",
-  "wow": 0,
-  "screenshot": true,
+  "desc": "Midea indoor and outdoor units in showroom display with brochures",
+  "kind": "checked",
+  "wow": 6,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/04.jpg": {
+  "desc": "Three Gree outdoor units neatly mounted on steel frame on balcony",
+  "kind": "checked",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/05.jpg": {
+  "desc": "New split air conditioners on display",
+  "kind": "checked",
+  "wow": 6,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/06.jpg": {
+  "desc": "Four outdoor AC units stacked on a balcony wall with piping",
+  "kind": "checked",
+  "wow": 6,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/home/07.jpg": {
+  "desc": "White wall-mounted split indoor unit above door in pink room",
+  "kind": "checked",
+  "wow": 7,
+  "screenshot": false,
   "child_face": false
  }
 }
