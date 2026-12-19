@@ -1,0 +1,177 @@
+{
+ "img/superior/03.jpg": {
+  "desc": "Rectangular swimming pool surrounded by lush tropical garden greenery",
+  "kind": "pool",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/superior/01.jpg": {
+  "desc": "Outdoor pool area with lush tropical plants and green turf",
+  "kind": "pool",
+  "wow": 5,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/superior/00.jpg": {
+  "desc": "Hotel room with wardrobe, flat screen TV on cabinet",
+  "kind": "interior",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/triple/00.jpg": {
+  "desc": "Two-story hotel building with blue swimming pool courtyard",
+  "kind": "pool",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/superior/02.jpg": {
+  "desc": "Small bathroom with mosaic tiles, toilet, and shower cabin",
+  "kind": "bathroom",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/superior/04.jpg": {
+  "desc": "Small room with wooden wardrobe, door, and window with curtain",
+  "kind": "interior",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/triple/02.jpg": {
+  "desc": "Covered corridor with chairs, plants, green carpet, pink walls",
+  "kind": "terrace",
+  "wow": 4,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/triple/01.jpg": {
+  "desc": "TCL smart TV on wooden entertainment unit showing Google TV home screen",
+  "kind": "screenshot",
+  "wow": 0,
+  "screenshot": true,
+  "child_face": false
+ },
+ "img/standard/01.jpg": {
+  "desc": "Two-story hotel building with swimming pool and tropical gardens",
+  "kind": "pool",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/triple/04.jpg": {
+  "desc": "Small bathroom with mosaic tiles, toilet, and shower cabin",
+  "kind": "bathroom",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/triple/03.jpg": {
+  "desc": "Small bathroom with mosaic tiles, toilet, and orange shower cabin",
+  "kind": "bathroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/standard/00.jpg": {
+  "desc": "Twin beds purple bedding swan towel art hotel room",
+  "kind": "bedroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/deluxe/02.jpg": {
+  "desc": "Black leather sofa beneath large window with green garden view",
+  "kind": "interior",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/standard/04.jpg": {
+  "desc": "Covered corridor with lounge chairs, artificial grass, tropical plants",
+  "kind": "exterior",
+  "wow": 5,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/standard/03.jpg": {
+  "desc": "Purple striped shower cubicle beside white toilet colorful tiles",
+  "kind": "bathroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/standard/02.jpg": {
+  "desc": "TV on dark wood media console in living room",
+  "kind": "interior",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/deluxe/01.jpg": {
+  "desc": "Two-story hotel building with blue swimming pool and gardens",
+  "kind": "pool",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/deluxe/00.jpg": {
+  "desc": "Two single beds with teal comforters and brown towels",
+  "kind": "bedroom",
+  "wow": 2,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/king/03.jpg": {
+  "desc": "Purple-themed bathroom with striped shower door and floral tiles",
+  "kind": "bathroom",
+  "wow": 4,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/king/02.jpg": {
+  "desc": "Hotel room with TV unit, wardrobe, bed and balcony",
+  "kind": "interior",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/king/00.jpg": {
+  "desc": "Hotel room two beds with towel swan decorations",
+  "kind": "bedroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/king/01.jpg": {
+  "desc": "Blue swimming pool surrounded by tropical plants and hotel building",
+  "kind": "pool",
+  "wow": 6,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/deluxe/03.jpg": {
+  "desc": "Pink striped shower cabin, floral wallpaper, white toilet bathroom",
+  "kind": "bathroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/deluxe/04.jpg": {
+  "desc": "Bathroom with mosaic tiles, mirror, and vessel sink",
+  "kind": "bathroom",
+  "wow": 3,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/king/04.jpg": {
+  "desc": "Bathroom with mosaic accent wall, vessel sink, and mirror",
+  "kind": "bathroom",
+  "wow": 4,
+  "screenshot": false,
+  "child_face": false
+ }
+}
