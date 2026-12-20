@@ -1,0 +1,23 @@
+{
+ "img/p1/02.jpg": {
+  "desc": "Modern bathroom with black herringbone tiles and oval mirror",
+  "kind": "bathroom",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/p1/00.jpg": {
+  "desc": "Modern apartment interior with arched wooden doorway and dining area",
+  "kind": "interior",
+  "wow": 7,
+  "screenshot": false,
+  "child_face": false
+ },
+ "img/p1/01.jpg": {
+  "desc": "Modern bedroom with white bedding, decorative wall art, vanity mirror",
+  "kind": "bedroom",
+  "wow": 6,
+  "screenshot": false,
+  "child_face": false
+ }
+}
