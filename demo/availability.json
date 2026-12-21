@@ -2,7 +2,7 @@
  "site": "Your Villa (demo site)",
  "busy": [
   {
-   "start": "2026-12-20",
+   "start": "2026-12-21",
    "end": "2027-01-03"
   },
   {
@@ -13,5 +13,5 @@
  "sources": [
   "Airbnb (demo sample)"
  ],
- "updated": "2026-12-09T00:06:12.693Z"
+ "updated": "2026-12-21T00:11:17.883Z"
 }
