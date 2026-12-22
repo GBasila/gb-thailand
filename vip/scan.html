@@ -5,9 +5,13 @@
 button{font-size:18px;padding:14px 28px;border:0;border-radius:12px;background:var(--tg-theme-button-color,#e6c27a);color:var(--tg-theme-button-text-color,#0b1526);font-weight:600}p{opacity:.8}</style></head>
 <body><div><h2>📷 QR PromptPay</h2><p id="m">Наведите камеру на QR</p><button id="b">Сканировать</button></div>
 <script>
-var W=window.Telegram&&Telegram.WebApp;if(W){W.ready();W.expand()}
-function scan(){if(!W||!W.showScanQrPopup){document.getElementById("m").textContent="Сканер недоступен здесь — пришлите фото QR в чат бота.";return}
- W.showScanQrPopup({text:"Наведите на QR PromptPay"},function(t){if(t&&t.indexOf("000201")===0){W.closeScanQrPopup();W.sendData(t);return true}
- document.getElementById("m").textContent="Это не QR PromptPay. Попробуйте ещё раз.";return false})}
+var W=window.Telegram&&Telegram.WebApp,M=document.getElementById("m");if(W){W.ready();W.expand()}
+function scan(){
+ if(!W||!W.initData){M.textContent="Откройте эту страницу кнопкой «📷 Сканировать QR» в боте.";return}
+ if(!W.isVersionAtLeast||!W.isVersionAtLeast("6.4")){M.textContent="Обновите Telegram — или пришлите фото QR в чат бота (📎).";return}
+ try{W.showScanQrPopup({text:"Наведите на QR PromptPay"},function(t){if(!t)return false;W.closeScanQrPopup();
+  setTimeout(function(){try{W.sendData(String(t).slice(0,4000))}catch(e){M.textContent="Не удалось отправить: "+e.message+". Пришлите фото QR в чат бота (📎)."}},150);return true})}
+ catch(e){M.textContent="Сканер не открылся: "+e.message+". Пришлите фото QR в чат бота (📎)."}
+}
 document.getElementById("b").onclick=scan;scan();
 </script></body></html>
