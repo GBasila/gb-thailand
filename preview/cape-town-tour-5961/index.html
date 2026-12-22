@@ -365,6 +365,34 @@ html.ru [lang=en]{display:none!important}
   .hero .eyebrow .sep{display:none}
   .hero .eyebrow .city{display:block;margin-top:6px}
 }
+
+/* Film «Live the trip» (owner 22.12): nothing loads until the tap */
+.filmb{display:inline-flex;align-items:center;gap:12px;margin:0;padding:0 26px;min-height:50px;border:1px solid rgba(232,201,138,.7);border-radius:999px;background:rgba(6,13,23,.28);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--gold2);font:500 13.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:background .3s,border-color .3s,transform .25s}
+.filmb:hover{background:rgba(201,164,92,.16);border-color:var(--gold2);transform:translateY(-1px)}
+.filmb svg{width:13px;height:13px;flex:none}
+.filmb i{font-style:normal;opacity:.6;letter-spacing:.08em}
+.hero .filmb{margin-bottom:16px}
+.film-x:focus{outline:none}.film-x:focus-visible{outline:1px solid var(--gold2);outline-offset:3px}
+.filmb.sm{min-height:42px;padding:0 20px;font-size:12px;margin-top:22px;background:transparent}
+.film{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(3,7,13,.96);opacity:0;transition:opacity .45s ease}
+.film[hidden]{display:none}
+.film.on{opacity:1}
+.film-box{position:relative;width:min(94vw,calc(88vh*16/9));aspect-ratio:16/9;background:#000;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.film.tall .film-box{width:min(100vw,calc(100vh*9/16));aspect-ratio:9/16;max-height:100vh}
+.film video{display:block;width:100%;height:100%;object-fit:cover;background:#000;cursor:pointer}
+.film-x{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;z-index:3;width:44px;height:44px;border:1px solid rgba(232,201,138,.45);border-radius:50%;background:rgba(6,13,23,.55);color:var(--ivory);font:300 20px/1 var(--sans);cursor:pointer}
+.film-bar{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(244,239,230,.12);z-index:2}
+.film-bar b{display:block;height:100%;width:0;background:var(--gold)}
+.film-snd{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;padding:10px 18px;border:1px solid rgba(232,201,138,.55);border-radius:999px;background:rgba(6,13,23,.6);color:var(--gold2);font:500 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.film-end{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;text-align:center;background:radial-gradient(ellipse at center,rgba(13,29,48,.82),rgba(3,7,13,.94));opacity:0;pointer-events:none;transition:opacity .8s ease}
+.film-end.on{opacity:1;pointer-events:auto}
+.film-end h3{margin:0;font:300 clamp(34px,5vw,64px)/1.05 var(--serif);color:var(--ivory);letter-spacing:.01em}
+.film-end h3 em{color:var(--gold2)}
+.film-end .cta{margin-top:6px;width:auto}
+.film-end .again{background:none;border:0;color:var(--mute);font:500 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:8px}
+.film-end .again:hover{color:var(--gold2)}
+@media (max-width:899px){.hero .filmb{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.film,.film-end,.filmb{transition:none}}
 </style>
 <script>(function(){var h=document.documentElement;h.classList.add("js");var q=(location.search.match(/[?&]lang=(en|ru)/)||[])[1],s=null;try{s=localStorage.getItem("bt-lang")}catch(e){}var l=q||s||((navigator.language||"").slice(0,2).toLowerCase()==="ru"?"ru":"en");if(l==="ru"){h.classList.add("ru");h.lang="ru"}})()</script>
 <script>window.GBKEY="cape-town-tour-5961"</script></head>
@@ -389,6 +417,7 @@ html.ru [lang=en]{display:none!important}
     <h1><span><b>Ride.</b></span><span><b>Race.</b></span><span><b><em>Live.</em></b></span></h1>
     <p class="lead fade"><span lang="en">A Harley to the Cape of Good Hope. A Cobra with the top down. Big fish on the line, wine in the valleys, late evenings in small jazz rooms. A small group, every detail arranged, and room to think.</span><span lang="ru">Harley до мыса Доброй Надежды. Cobra без крыши. Крупная рыба на крючке, вино в долинах, поздние вечера в маленьких джаз-клубах. Небольшая группа, всё продумано, и наконец есть место для мыслей.</span></p>
     <div class="fade">
+      <button type="button" class="filmb" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span lang="en">Live the trip</span><span lang="ru">Прожить тур</span><i><span lang="en">· 50 s</span><span lang="ru">· 50 с</span></i></button><br>
       <a class="cta" href="https://wa.me/66632287050?text=Hi!%20I'd%20like%20dates%20and%20price%20for%20the%20Bad%20Trip%20tour%20to%20Cape%20Town.%0A%0A%23site-cape-town-tour-5961" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg><span lang="en">Request dates &amp; price</span><span lang="ru">Узнать даты и цену</span></a>
       <p class="note"><span lang="en">Opens WhatsApp. The chat is called GB Management: it is the Bad Trip assistant.</span><span lang="ru">Откроется WhatsApp. Чат называется GB Management: это ассистент Bad Trip.</span></p>
     </div>
@@ -551,6 +580,7 @@ html.ru [lang=en]{display:none!important}
         <li class="rv"><b><span lang="en">Night</span><span lang="ru">Ночь</span></b><p><span lang="en">A small jazz room. Then the deep sleep you forgot about.</span><span lang="ru">Маленький джаз-клуб. А потом крепкий сон, о котором вы давно забыли.</span></p></li>
       </ol>
       <p class="tlnote rv"><span lang="en">An example of how a day can feel. The programme and dates are confirmed by the organiser.</span><span lang="ru">Пример того, каким может быть день. Программу и даты подтверждает организатор.</span></p>
+      <button type="button" class="filmb sm" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><span lang="en">Live the trip on film</span><span lang="ru">Прожить тур в фильме</span></button>
     </div>
   </div>
 </section>
@@ -726,6 +756,51 @@ html.ru [lang=en]{display:none!important}
   window.addEventListener("scroll",req,{passive:true});
   window.addEventListener("resize",req);
   frame();
+})();
+</script>
+
+<div class="film" id="film" hidden role="dialog" aria-modal="true" aria-label="Bad Trip · Cape Town">
+  <button type="button" class="film-x" aria-label="Close">✕</button>
+  <div class="film-box">
+    <video playsinline preload="none"></video>
+    <div class="film-bar"><b></b></div>
+    <button type="button" class="film-snd" hidden><span lang="en">Tap for sound</span><span lang="ru">Включить звук</span></button>
+    <div class="film-end">
+      <h3>Ride. Race. <em>Live.</em></h3>
+      <a class="cta" href="https://wa.me/66632287050?text=Hi!%20I'd%20like%20dates%20and%20price%20for%20the%20Bad%20Trip%20tour%20to%20Cape%20Town.%0A%0A%23site-cape-town-tour-5961" target="_blank" rel="noopener"><span lang="en">Ask for dates</span><span lang="ru">Узнать даты</span></a>
+      <button type="button" class="again"><span lang="en">↻ Watch again</span><span lang="ru">↻ Смотреть ещё раз</span></button>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var o=document.getElementById("film"); if(!o) return;
+  var v=o.querySelector("video"), bar=o.querySelector(".film-bar b"), end=o.querySelector(".film-end"), snd=o.querySelector(".film-snd"), last=null, ov="";
+  function tall(){return window.matchMedia("(max-aspect-ratio: 1/1)").matches}
+  function play(){ var p=v.play(); if(p&&p.catch) p.catch(function(){ v.muted=true; snd.hidden=false; v.play().catch(function(){}); }); }
+  function open(e){
+    last=e&&e.currentTarget; var t=tall(), k=t?"9x16":"16x9";
+    o.classList.toggle("tall",t);
+    if(v.dataset.k!==k){ v.dataset.k=k; v.poster="film/poster-"+k+".jpg"; v.src="film/badtrip-"+k+".mp4"; }
+    end.classList.remove("on"); snd.hidden=true; v.muted=false; try{v.currentTime=0}catch(x){}
+    o.hidden=false; ov=document.documentElement.style.overflow; document.documentElement.style.overflow="hidden";
+    requestAnimationFrame(function(){ o.classList.add("on"); });
+    play(); o.querySelector(".film-x").focus({preventScroll:true});
+  }
+  function close(){
+    v.pause(); o.classList.remove("on"); document.documentElement.style.overflow=ov;
+    setTimeout(function(){ o.hidden=true; }, window.matchMedia("(prefers-reduced-motion: reduce)").matches?0:450);
+    if(last) last.focus({preventScroll:true});
+  }
+  document.querySelectorAll("[data-film]").forEach(function(b){ b.addEventListener("click",open); });
+  o.querySelector(".film-x").addEventListener("click",close);
+  o.addEventListener("click",function(e){ if(e.target===o) close(); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&!o.hidden) close(); });
+  v.addEventListener("click",function(){ if(v.paused) play(); else v.pause(); });
+  v.addEventListener("timeupdate",function(){ if(v.duration) bar.style.width=(100*v.currentTime/v.duration)+"%"; });
+  v.addEventListener("ended",function(){ end.classList.add("on"); });
+  snd.addEventListener("click",function(){ v.muted=false; snd.hidden=true; });
+  o.querySelector(".again").addEventListener("click",function(){ end.classList.remove("on"); try{v.currentTime=0}catch(x){} play(); });
 })();
 </script>
 </body>
