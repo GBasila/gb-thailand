@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Scan QR</title><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:var(--tg-theme-bg-color,#0b1526);color:var(--tg-theme-text-color,#fff);display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box}
+button{font-size:18px;padding:14px 28px;border:0;border-radius:12px;background:var(--tg-theme-button-color,#e6c27a);color:var(--tg-theme-button-text-color,#0b1526);font-weight:600}p{opacity:.8}</style></head>
+<body><div><h2>📷 QR PromptPay</h2><p id="m">Наведите камеру на QR</p><button id="b">Сканировать</button></div>
+<script>
+var W=window.Telegram&&Telegram.WebApp;if(W){W.ready();W.expand()}
+function scan(){if(!W||!W.showScanQrPopup){document.getElementById("m").textContent="Сканер недоступен здесь — пришлите фото QR в чат бота.";return}
+ W.showScanQrPopup({text:"Наведите на QR PromptPay"},function(t){if(t&&t.indexOf("000201")===0){W.closeScanQrPopup();W.sendData(t);return true}
+ document.getElementById("m").textContent="Это не QR PromptPay. Попробуйте ещё раз.";return false})}
+document.getElementById("b").onclick=scan;scan();
+</script></body></html>
