@@ -287,4 +287,10 @@ function mk(get){var b=document.createElement("button"),s=document.createElement
 b.onclick=async function(e){e.stopPropagation();var g=get();if(!g)return;var u=location.origin+location.pathname+"#"+g[0];try{if(navigator.share&&matchMedia("(pointer:coarse)").matches){await navigator.share({title:g[1],url:u});return}await navigator.clipboard.writeText(u);s.textContent=L()[1];clearTimeout(t);t=setTimeout(function(){s.textContent=L()[0]},2200)}catch(x){}};return b}
 var v=document.querySelector("#vs .bx")||document.querySelector("#m .box");if(v&&typeof cur!=="undefined")v.appendChild(mk(function(){return cur?["apt-"+cur.id,cur.t]:null}));
 document.querySelectorAll(".gbsale-c[id]").forEach(function(c){c.appendChild(mk(function(){return[c.id,(c.querySelector("h3")||{}).textContent||document.title]}))});
-new MutationObserver(function(){A.forEach(function(s){s.textContent=L()[0]})}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script></body></html>
+new MutationObserver(function(){A.forEach(function(s){s.textContent=L()[0]})}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script><script id="gbe-mi">(function(){var M=document.getElementById("vs")||document.getElementById("m");if(!M||!document.querySelector(".gbe-info"))return;
+function put(){try{if(typeof L==="undefined"||typeof cur==="undefined"||!cur)return;var i=L.indexOf(cur),old=document.getElementById("gbe-mi-b");if(old)old.remove();if(i<0)return;
+var b=document.querySelector('.card [data-i="'+i+'"]'),c=b&&b.closest(".card"),x=c&&c.querySelector(".gbe-info");if(!x)return;
+var t=document.getElementById("gd")||(document.getElementById("msp")||{}).parentNode;if(!t)return;var d=x.cloneNode(true);d.id="gbe-mi-b";d.open=true;
+var r=document.getElementById("mrt");if(r&&r.parentNode===t)t.insertBefore(d,r.nextSibling);else t.appendChild(d)}catch(e){}}
+var n=document.getElementById("gn")||document.getElementById("mt");if(n&&window.MutationObserver)new MutationObserver(put).observe(n,{childList:true,characterData:true,subtree:true});
+new MutationObserver(put).observe(M,{attributes:true,attributeFilter:["class","hidden","open"]});put()})()</script></body></html>
