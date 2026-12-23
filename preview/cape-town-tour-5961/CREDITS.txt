@@ -1,28 +1,6 @@
-Bad Trip · Cape Town (demo site) - photo credits
-All photos from Pexels (free to use under the Pexels license). Used as illustrative stock, not the organiser's own photos.
-
-img/hero-p-*.webp, img/hero-l-*.webp (wide crop) - Taryn Elliott - https://www.pexels.com/photo/aerial-view-of-a-beach-4253928/
-img/cape-*.webp       - Adrien Olichon - https://www.pexels.com/photo/scenic-cape-point-ocean-view-under-blue-skies-36613189/
-img/cobra-*.webp      - Samuel Becerra - https://www.pexels.com/photo/view-of-a-vintage-car-14251171/
-img/g-road-*.webp     - Laker - https://www.pexels.com/photo/motorcycle-on-asphalt-road-near-rocky-formation-6156361/
-img/g-cobra-*.webp    - Leif Bergerson - https://www.pexels.com/photo/blue-convertible-sports-car-near-the-beach-9545539/
-img/final-*.webp      - K - https://www.pexels.com/photo/stunning-aerial-view-of-lion-s-head-at-sunset-33622085/
-
-v2 (22.12.2026), also Pexels:
-img/glass-*.webp      - Akashni Weimers - https://www.pexels.com/photo/close-up-of-wine-in-glasses-13772588/  (wine + protea)
-img/bokaap-*.webp     - Tedphen Armand Nzawou - https://www.pexels.com/photo/vibrant-bo-kaap-architecture-in-cape-town-37956720/  (Bo-Kaap)
-img/peng-*.webp       - Beachbumology  . - https://www.pexels.com/photo/close-up-shot-of-penguins-8802706/  (penguins)
-img/table-*.webp      - kaylin Jacobs - https://www.pexels.com/photo/sea-foam-on-a-rocky-shore-4599095/  (Table Mountain from the bay)
-img/jazz-*.webp       - Olaseni Omoare - https://www.pexels.com/photo/black-and-white-saxophone-player-in-focus-32297817/  (saxophonist)
-img/bar-*.webp        - Igor Meghega - https://www.pexels.com/photo/men-sitting-on-terrace-in-bay-on-sea-coast-15565931/  (seaside bar)
-img/friends-*.webp    - Kindel Media - https://www.pexels.com/photo/two-men-talking-together-7935847/  (two men laughing)
-img/fish-*.webp       - David Kanigan - https://www.pexels.com/photo/scenic-fishing-boat-at-sunrise-in-stamford-harbor-41060052/
-img/yacht-*.webp      - Tolga Aslantürk - https://www.pexels.com/photo/yacht-on-sea-10514472/
-img/reels-*.webp      - Pixabay - https://www.pexels.com/photo/3-lined-brass-and-black-fishing-reel-209810/
-img/aerial-*.webp     - Tolga Aslantürk - https://www.pexels.com/photo/white-yacht-sailing-on-blue-sea-13668548/
-img/ride-*.webp       - Javier Aguilera - https://www.pexels.com/photo/cruiser-motorcycle-on-dirt-road-2611691/
-img/wine-*.webp       - Tim Mossholder - https://www.pexels.com/photo/green-plants-near-a-mountain-2331884/
-img/pour-*.webp       - Emanuele Nuccilli - https://www.pexels.com/photo/pouring-red-wine-at-a-rustic-wine-bar-28826629/
-img/whisky-*.webp     - Israyosoy S. - https://www.pexels.com/photo/elegant-bar-counter-with-crystal-glass-and-shakers-41142597/
-img/dawn-*.webp       - Quang Nguyen Vinh - https://www.pexels.com/photo/person-riding-on-motorcycle-2177200/
-img/yt-*-640.webp      - thumbnails of Alexandr Volovik's own stage videos on YouTube (links he sent 21.12)
+Bad Trip · Cape Town — site v2 (23.12.2026)
+Photos (img/) and loops (vid/): Alexandr Volovik's own photos and videos from the last Bad Trip in Cape Town, except:
+img/ride-*, img/cobra-*, img/fish-* — Pexels (free licence): Javier Aguilera (ride), Samuel Becerra (cobra), David Kanigan (fish).
+Film film/badtrip-v4-9x16.mp4 (56 s): mostly Alexandr's own footage; Pexels clips by Taryn Elliott, Tom Shutkin, Mytho Digital,
+Ali Akdemir, Philipp Fahlbusch, K, AP Vibes, Alena Darmel, Yan Krukau, RDNE Stock project.
+Film music: generated for this film with ElevenLabs Music (paid plan, commercial use).
