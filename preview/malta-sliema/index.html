@@ -236,7 +236,7 @@ document.querySelectorAll("[data-gbx-msg]").forEach(function(b){b.onclick=functi
 <img src="img/cars/zoe.jpg?v=2" alt="Renault Zoe electric car" width="1100" height="1423" style="width:100%;height:auto;aspect-ratio:1100/1423;max-height:460px;object-fit:cover;border-radius:16px;display:block">
 <div><p style="margin:0 0 10px"><strong style="display:inline">Renault Zoe</strong> — fully electric · automatic · about 300 km per charge, charging stations all over Malta. 3 cars, parked at our dedicated parking — pick yours up after check-in.</p>
 <div style="display:grid;grid-template-columns:1fr auto auto;gap:6px 18px;font-size:15px;margin:12px 0"><span></span><b style="opacity:.7;font-size:13px">Nov–Mar</b><b style="opacity:.7;font-size:13px">Apr–Oct</b>
-<span>1 day</span><b>€70</b><b>€70</b><span>Weekly package</span><b>€150</b><b>€200</b><span>Monthly package</span><b>€400</b><b>€500</b></div>
+<span>1 day</span><b>€70</b><b>€70</b><span>Weekly package</span><b>€100</b><b>€200</b><span>Monthly package</span><b>€300</b><b>€500</b></div>
 <p style="margin:0 0 6px;font-size:14.5px">Optional full insurance +€20/day · €100 refundable deposit · drivers 25+ · please return it fully charged.</p>
 <p style="margin:0 0 14px;font-size:14.5px;opacity:.8">✈️ From the airport: Bolt or Uber stop right opposite the entrance — about €20 to the apartment, no queue, no parking search.</p>
 <a class="btn" href="#stays">Choose your stay — add the car in the booking</a></div></div></div></section>
@@ -301,7 +301,7 @@ function chk(){if(!av)return;av.className="av";av.textContent="";if(!AV||!cur||!
  const n=Math.round((new Date(co.value)-new Date(ci.value))/864e5),est=cur.pn?" · ≈ "+cur.ps+(cur.pn*n)+" for "+n+" night"+(n>1?"s":"")+" (the host confirms the final price)":"";
  if(hit){av.classList.add("busy");av.textContent="❌ Booked "+hit.start+" → "+hit.end+" — try other dates"}else{av.classList.add("free");av.textContent="✅ Available for your dates"+est}}
 ci.onchange=co.onchange=chk;
-const CAR={day:70,week:[150,200],month:[400,500]},CD={day:1,week:7,month:30};
+const CAR={day:70,week:[100,200],month:[300,500]},CD={day:1,week:7,month:30};
 function carCalc(){document.getElementById("cbox").style.display=con.checked?"block":"none";const pk=con.checked?cpk.value:"";document.getElementById("cdw").style.display=pk==="day"?"block":"none";const out=document.getElementById("ctot");if(!pk){out.textContent="";return null}
  const hi=ci.value?(m=>m>=4&&m<=10)(+ci.value.slice(5,7)):false,days=pk==="day"?+cdays.value:CD[pk],base=pk==="day"?CAR.day*days:CAR[pk][hi?1:0],ins=cins.checked?20*days:0,tot=base+ins;
  const name=pk==="day"?days+" day"+(days>1?"s":""):pk==="week"?"Weekly package":"Monthly package";
