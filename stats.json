@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T06:19:59.348Z",
+  "updatedAt": "2026-12-26T18:48:58.580Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 1003,
-    "siteVisits": 788,
-    "socialViews": 23141,
-    "likes": 227,
-    "posts": 126,
-    "followers": 962,
+    "siteViews": 1023,
+    "siteVisits": 807,
+    "socialViews": 25281,
+    "likes": 251,
+    "posts": 130,
+    "followers": 961,
     "comments": 5,
     "waContacts": 6,
     "requests": 11,
@@ -27,15 +27,15 @@
   "countries": [
     [
       "TH",
-      429
+      433
     ],
     [
       "US",
-      183
+      189
     ],
     [
       "SE",
-      28
+      29
     ],
     [
       "IE",
@@ -46,22 +46,22 @@
       26
     ],
     [
+      "CN",
+      19
+    ],
+    [
       "KZ",
       18
     ],
     [
       "NL",
-      16
-    ],
-    [
-      "CN",
-      12
+      17
     ]
   ],
   "sources": {
-    "direct": 486,
-    "ig": 169,
-    "fb": 102,
+    "direct": 500,
+    "ig": 170,
+    "fb": 106,
     "gbmanagementthailand.com": 27,
     "gb-villas.gbmanagement.app": 2,
     "google": 1,
