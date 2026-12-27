@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-26T18:48:58.580Z",
+  "updatedAt": "2026-12-27T07:08:58.428Z",
   "countingSince": "2026-12-06",
   "totals": {
-    "siteViews": 1023,
-    "siteVisits": 807,
-    "socialViews": 25281,
-    "likes": 251,
-    "posts": 130,
-    "followers": 961,
+    "siteViews": 1049,
+    "siteVisits": 829,
+    "socialViews": 25622,
+    "likes": 252,
+    "posts": 131,
+    "followers": 962,
     "comments": 5,
     "waContacts": 6,
     "requests": 11,
     "confirmed": 5,
     "paid": 3,
-    "sites": 18,
-    "leads": 25
+    "sites": 19,
+    "leads": 27
   },
   "leadsBySource": {
     "WhatsApp напрямую": 10,
     "Instagram": 6,
+    "LINE": 4,
     "сайты": 3,
     "главный сайт": 3,
-    "LINE": 2,
     "приглашение": 1
   },
   "countries": [
     [
       "TH",
-      433
+      449
     ],
     [
       "US",
@@ -47,7 +47,7 @@
     ],
     [
       "CN",
-      19
+      25
     ],
     [
       "KZ",
@@ -59,7 +59,7 @@
     ]
   ],
   "sources": {
-    "direct": 500,
+    "direct": 522,
     "ig": 170,
     "fb": 106,
     "gbmanagementthailand.com": 27,
