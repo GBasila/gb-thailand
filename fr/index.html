@@ -686,5 +686,17 @@ b.addEventListener("click",function(e){e.stopPropagation();op(m.hidden)});
 addEventListener("resize",function(){if(!m.hidden)op(false)});addEventListener("scroll",function(){if(!m.hidden&&innerWidth>640)op(false)},{passive:true});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!m.hidden){op(false);b.focus()}})}
 window.GBLbind=bind;var ws=document.querySelectorAll("[data-gbl]");for(var i=0;i<ws.length;i++)bind(ws[i])})();</script>
-</body>
+<!--gbpixel--><script>(function(){try{var ID="2072851733349379",K="gbconsent",T={"en":["We use cookies to show you our offers on Instagram and Facebook.","OK","No, thanks","Privacy"],"ru":["Мы используем cookies, чтобы показывать вам наши предложения в Instagram и Facebook.","OK","Нет, спасибо","Конфиденциальность"],"th":["เราใช้คุกกี้เพื่อแสดงข้อเสนอของเราให้คุณเห็นบน Instagram และ Facebook","ตกลง","ไม่ ขอบคุณ","ความเป็นส่วนตัว"],"zh":["我们使用 Cookie，以便在 Instagram 和 Facebook 上向您展示我们的优惠。","好的","不用了","隐私"],"de":["Wir verwenden Cookies, um Ihnen unsere Angebote auf Instagram und Facebook zu zeigen.","OK","Nein, danke","Datenschutz"],"fr":["Nous utilisons des cookies pour vous montrer nos offres sur Instagram et Facebook.","OK","Non merci","Confidentialité"]},P="https://gbmanagementthailand.com/privacy.html";
+function load(){if(window.fbq)return;!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init",ID);fbq("track","PageView");var src=localStorage.getItem("gbsrc")||"";if(/^radar/.test(src)&&!sessionStorage.getItem("gbrv")){sessionStorage.setItem("gbrv","1");fbq("trackCustom","RadarVisit",{src:src})}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"],a[href$="/wa"],a[href*="whatsapp"]');if(a&&window.fbq)fbq("track","Lead",{content_name:"whatsapp"})},true)}
+var c=localStorage.getItem(K);if(c==="ok"){load();return}if(c==="no")return;
+function bar(){var l=(document.documentElement.lang||"en").slice(0,2).toLowerCase(),t=T[l]||T.en,d=document.createElement("div");d.id="gbcookie";d.setAttribute("role","dialog");
+d.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:560px;margin:0 auto;background:rgba(20,22,28,.96);color:#fff;border-radius:14px;padding:12px 14px;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.35);display:flex;flex-wrap:wrap;gap:10px;align-items:center";
+var p=document.createElement("span");p.style.cssText="flex:1 1 240px";p.textContent=t[0]+" ";var a=document.createElement("a");a.href=P;a.target="_blank";a.rel="noopener";a.textContent=t[3];a.style.cssText="color:#cfd8ff;text-decoration:underline";p.appendChild(a);
+var ok=document.createElement("button"),no=document.createElement("button");ok.textContent=t[1];no.textContent=t[2];
+ok.style.cssText="border:0;border-radius:10px;padding:8px 18px;background:#fff;color:#111;font-weight:600;cursor:pointer";no.style.cssText="border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:8px 12px;background:transparent;color:#fff;cursor:pointer";
+ok.onclick=function(){localStorage.setItem(K,"ok");d.remove();load()};no.onclick=function(){localStorage.setItem(K,"no");d.remove()};
+d.appendChild(p);d.appendChild(no);d.appendChild(ok);document.body.appendChild(d)}
+if(document.body)bar();else document.addEventListener("DOMContentLoaded",bar)}catch(e){}})();</script><!--/gbpixel--></body>
 </html>
